@@ -1,0 +1,456 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+   "titulo_original": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+   "enlace": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
+   "titulo_original": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
+   "enlace": "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Varios de los criptógrafos más destacados del mundo crean un comité de crisis para estar preparados ante un posible avance de IA contra RSA",
+   "titulo_original": "Varios de los criptógrafos más destacados del mundo crean un comité de crisis para estar preparados ante un posible avance de IA contra RSA",
+   "enlace": "https://www.xataka.com/seguridad/varios-criptografos-destacados-mundo-crean-comite-crisis-para-dia-que-ia-rompa-cifrado-rsa-hay-quien-dice-que-ha-pasado",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Corregir textos con IA sin que te reescriba: qué hacen LanguageTool, Word, Gemini en Docs, ChatGPT y Claude con tu español",
+   "titulo_original": "Corregir textos con IA sin que te reescriba: qué hacen LanguageTool, Word, Gemini en Docs, ChatGPT y Claude con tu español",
+   "enlace": "https://wwwhatsnew.com/2026/11/30/corregir-textos-ia-ortografia-gramatica-sin-reescribir/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Skimming en cajeros y datáfonos: cómo detectar un lector manipulado y qué hacer si te clonan la tarjeta",
+   "titulo_original": "Skimming en cajeros y datáfonos: cómo detectar un lector manipulado y qué hacer si te clonan la tarjeta",
+   "enlace": "https://wwwhatsnew.com/2026/11/30/skimming-cajeros-datafonos-detectar-tarjeta-clonada-reclamar/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Planes de streaming con anuncios en España: cuánto ahorras de verdad en Netflix, Disney+, HBO Max y Prime Video, y qué pierdes por el camino",
+   "titulo_original": "Planes de streaming con anuncios en España: cuánto ahorras de verdad en Netflix, Disney+, HBO Max y Prime Video, y qué pierdes por el camino",
+   "enlace": "https://wwwhatsnew.com/2026/11/30/planes-streaming-con-anuncios-espana-cuanto-ahorras/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Google ha pasado de ir por detrás a llevar la delantera en los modelos IA por un motivo: la \"automejora\" recursiva",
+   "titulo_original": "Google ha pasado de ir por detrás a llevar la delantera en los modelos IA por un motivo: la \"automejora\" recursiva",
+   "enlace": "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Google le bloqueó la cuenta a un usuario por un falso positivo. La moraleja es que dependemos mucho de iniciar sesión con Google",
+   "titulo_original": "Google le bloqueó la cuenta a un usuario por un falso positivo. La moraleja es que dependemos mucho de iniciar sesión con Google",
+   "enlace": "https://www.xataka.com/servicios/google-le-bloqueo-cuenta-a-usuario-falso-positivo-moraleja-que-dependemos-mucho-iniciar-sesion-google",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
+   "titulo_original": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
+   "enlace": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "MuyLinux",
+   "titulo": "La comunicación responsable en la era del “Vulnpocalypse”",
+   "titulo_original": "La comunicación responsable en la era del “Vulnpocalypse”",
+   "enlace": "https://www.muylinux.com/2026/11/30/la-comunicacion-responsable-en-la-era-del-vulnpocalypse/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Ubunlog",
+   "titulo": "Qué es el protocolo MCP",
+   "titulo_original": "Qué es el protocolo MCP",
+   "enlace": "https://ubunlog.com/que-es-el-protocolo-mcp/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "Microsoft por fin se deshace de una de las aplicaciones de Windows más arcaicas",
+   "titulo_original": "Microsoft por fin se deshace de una de las aplicaciones de Windows más arcaicas",
+   "enlace": "https://hipertextual.com/software/microsoft-por-fin-se-deshace-del-cliente-telnet-de-windows/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Crean un modelo de IA que analiza sismos, suelo y estructuras para evaluar riesgos edilicios",
+   "titulo_original": "Crean un modelo de IA que analiza sismos, suelo y estructuras para evaluar riesgos edilicios",
+   "enlace": "https://www.infobae.com/tecno/2026/11/30/crean-un-modelo-de-ia-que-analiza-sismos-suelo-y-estructuras-para-evaluar-riesgos-edilicios/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Nvidia enfrenta nuevas dudas por el posible desvío de chips restringidos hacia China",
+   "titulo_original": "Nvidia enfrenta nuevas dudas por el posible desvío de chips restringidos hacia China",
+   "enlace": "https://www.infobae.com/tecno/2026/11/30/nvidia-enfrenta-nuevas-dudas-por-el-posible-desvio-de-chips-restringidos-hacia-china/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Las carreras que debes estudiar en 2027, según Jensen Huang, CEO de Nvidia",
+   "titulo_original": "Las carreras que debes estudiar en 2027, según Jensen Huang, CEO de Nvidia",
+   "enlace": "https://www.infobae.com/tecno/2026/11/30/las-carreras-que-debes-estudiar-en-2027-segun-jensen-huang-ceo-de-nvidia/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Apple Music Replay 2026: del resumen del año a toda tu historia musical",
+   "titulo_original": "Apple Music Replay 2026: del resumen del año a toda tu historia musical",
+   "enlace": "https://www.muycomputer.com/2026/11/30/apple-music-replay-2026-del-resumen-del-ano-a-toda-tu-historia-musical/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Anthropic pisa el freno: retrasa el entrenamiento de su próxima IA",
+   "titulo_original": "Anthropic pisa el freno: retrasa el entrenamiento de su próxima IA",
+   "enlace": "https://www.muycomputer.com/2026/11/30/anthropic-pisa-el-freno-retrasa-el-entrenamiento-de-su-proxima-ia/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Star Wars: Starfighter despega: así es su primer tráiler",
+   "titulo_original": "Star Wars: Starfighter despega: así es su primer tráiler",
+   "enlace": "https://www.muycomputer.com/2026/11/30/star-wars-starfighter-despega-asi-es-su-primer-trailer/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "Jorge Volpi: \"Los usuarios de IA se dividen entre los que la usan para pensar mejor y los que la usan para no pensar”",
+   "titulo_original": "Jorge Volpi: \"Los usuarios de IA se dividen entre los que la usan para pensar mejor y los que la usan para no pensar”",
+   "enlace": "https://es.wired.com/articulos/big-interview-entrevista-jorge-volpi-la-republica-inteligencia-artificial",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "Por fin llega un chatbot con mensajes cifrados de extremo a extremo... más o menos",
+   "titulo_original": "Por fin llega un chatbot con mensajes cifrados de extremo a extremo... más o menos",
+   "enlace": "https://es.wired.com/articulos/por-fin-llega-un-chatbot-con-mensajes-cifrados-de-extremo-a-extremo-mas-o-menos",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "La revista Nature recoge una inquietud que va más allá de las matemáticas: la IA podría tener la llave del candado de Internet",
+   "titulo_original": "La revista Nature recoge una inquietud que va más allá de las matemáticas: la IA podría tener la llave del candado de Internet",
+   "enlace": "https://www.xataka.com/robotica-e-ia/revista-nature-recoge-inquietud-que-va-alla-matematicas-ia-podria-tener-llave-candado-internet",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "Christopher Nolan reconoce que es imposible parodiar la IA:\"No puedes ir por delante de la locura\"",
+   "titulo_original": "Christopher Nolan reconoce que es imposible parodiar la IA:\"No puedes ir por delante de la locura\"",
+   "enlace": "https://www.xataka.com/cine-y-tv/christopher-nolan-reconoce-que-imposible-criticar-ia-no-puedes-ir-delante-locura",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "The College Board says SAT test taker data was breached with help from AI",
+   "titulo_original": "The College Board says SAT test taker data was breached with help from AI",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "titulo_original": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "titulo_original": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "enlace": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "titulo_original": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "titulo_original": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "titulo_original": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "enlace": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "titulo_original": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "enlace": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "titulo_original": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "enlace": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "titulo_original": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "enlace": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Amazon’s Microsoft Office rival lets AI edit alongside you – with its own cursor",
+   "titulo_original": "Amazon’s Microsoft Office rival lets AI edit alongside you – with its own cursor",
+   "enlace": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Dunkin’ is giving away 1 million free coffees – how to get yours",
+   "titulo_original": "Dunkin’ is giving away 1 million free coffees – how to get yours",
+   "enlace": "https://www.zdnet.com/home-and-office/how-to-get-free-dunkin-coffee/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
+   "titulo_original": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
+   "enlace": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Google Search may become the world’s first mainstream AI agent in 2027",
+   "titulo_original": "Google Search may become the world’s first mainstream AI agent in 2027",
+   "enlace": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+   "titulo_original": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+   "enlace": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "Netomi unlocks the agentic web for the enterprise",
+   "titulo_original": "Netomi unlocks the agentic web for the enterprise",
+   "enlace": "https://openai.com/business/customer-stories/netomi-2026",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "titulo_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "enlace": "https://huggingface.co/blog/allenai/olmicro",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Simon Willison",
+   "titulo": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "titulo_original": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "enlace": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "What this year’s Black Friday trends say about how people shop",
+   "titulo_original": "What this year’s Black Friday trends say about how people shop",
+   "enlace": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "How agents are reshaping software engineering",
+   "titulo_original": "How agents are reshaping software engineering",
+   "enlace": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Developer",
+   "titulo": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+   "titulo_original": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+   "enlace": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "GitHub Blog",
+   "titulo": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "titulo_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "enlace": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Python",
+   "fuente": "Real Python",
+   "titulo": "Generating Python Tests With AI: A Suite You Can Trust",
+   "titulo_original": "Generating Python Tests With AI: A Suite You Can Trust",
+   "enlace": "https://realpython.com/ai-python-test-generation/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "JetBrains IDEs now use GPU rendering by default on Wayland",
+   "titulo_original": "JetBrains IDEs now use GPU rendering by default on Wayland",
+   "enlace": "https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "First Ubuntu 27.04 monthly snapshot released for testing",
+   "titulo_original": "First Ubuntu 27.04 monthly snapshot released for testing",
+   "enlace": "https://www.omgubuntu.co.uk/2026/11/ubuntu-2704-monthly-snapshot-1-released",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Ars Technica",
+   "titulo": "Amazon takes another shot at productivity software, this time with AI agents",
+   "titulo_original": "Amazon takes another shot at productivity software, this time with AI agents",
+   "enlace": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Cryptanalytic result from Anthropic: paper title leaked",
+   "titulo_original": "Cryptanalytic result from Anthropic: paper title leaked",
+   "enlace": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+   "titulo_original": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+   "enlace": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+   "titulo_original": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+   "enlace": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+   "resumen": "",
+   "analisis": ""
+  }
+ ],
+ "ingles": null,
+ "modelos": []
+}

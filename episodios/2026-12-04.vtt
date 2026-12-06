@@ -1,0 +1,1141 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:07.837
+Hola. Esto es Radio Tecno, viernes 4 de diciembre. Hoy hay 15 noticias en español y 40 en
+
+00:00:07.837 --> 00:00:09.336
+inglés.
+
+00:00:09.436 --> 00:00:12.456
+Primero, las noticias en español.
+
+00:00:12.556 --> 00:00:15.000
+Inteligencia artificial.
+
+00:00:15.100 --> 00:00:19.150
+De Xataka: Ese grupo que nunca leo por pereza ya tiene quien lo lea
+
+00:00:19.150 --> 00:00:23.568
+por mí: el nuevo agente de Telegram es mi revisor con IA.
+
+00:00:23.668 --> 00:00:27.143
+Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y
+
+00:00:27.143 --> 00:00:30.980
+dispuesto a presentar una novedad para Telegram con la que cambiar por completo el
+
+00:00:30.980 --> 00:00:36.943
+uso de la mensajería instantánea: Dictator. Es una aplicación de IA, de momento para
+
+00:00:36.943 --> 00:00:41.743
+ordenadores con macOS, que une Telegram con un agente que tiene su propio ordenador
+
+00:00:41.743 --> 00:00:47.805
+virtual. Está basado en Hermes y ya está disponible para probar. No tardé en
+
+00:00:47.805 --> 00:00:53.580
+hacerlo. Se llama Dictator, utiliza como cerebro las suscripciones de IA que ya estemos
+
+00:00:53.580 --> 00:00:58.943
+pagando (también puede enlazar por API con servicios como OpenRouter) y se mantiene vigilante
+
+00:00:58.943 --> 00:01:03.755
+en local y a golpe de Telegram. Ambos quedan enlazados en el primer paso
+
+00:01:03.755 --> 00:01:05.664
+de configuración.
+
+00:01:05.764 --> 00:01:11.539
+De Xataka: Tenía un montón de vídeos y quería uno solo, listo para publicar.
+
+00:01:11.539 --> 00:01:15.264
+Conecté CapCut a ChatGPT para conseguirlo.
+
+00:01:15.364 --> 00:01:19.314
+Grabar un vídeo solo es el primer paso, como escribir un borrador con lo
+
+00:01:19.314 --> 00:01:23.739
+que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar
+
+00:01:23.739 --> 00:01:28.951
+algo que valga la pena consumir. El contenido multimedia me cuesta bastante más que
+
+00:01:28.951 --> 00:01:32.239
+el escrito, por eso me atrae la idea de hacer lo primero con lo
+
+00:01:32.239 --> 00:01:37.251
+segundo. ¿Por qué no subirle los cortes a ChatGPT y decirle cómo quiero el
+
+00:01:37.251 --> 00:01:44.564
+resultado? CapCut ha abierto la puerta justo a esto. El plugin. Tener soltura para
+
+00:01:44.564 --> 00:01:49.476
+escribir, y saber cómo hacerlo para expresar en texto las ideas, es la habilidad
+
+00:01:49.476 --> 00:01:53.914
+que no esperaba necesitar en el mundo de la IA avanzada. Es justo la
+
+00:01:53.914 --> 00:01:57.876
+magia de esta tecnología: consigue lo que quieres si se lo dejas escrito en
+
+00:01:57.876 --> 00:01:59.472
+palabras.
+
+00:01:59.572 --> 00:02:06.122
+De Xataka: “Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare
+
+00:02:06.122 --> 00:02:10.584
+pide acelerar el cifrado tras los avisos de la NSA sobre la IA.
+
+00:02:10.684 --> 00:02:16.434
+Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar
+
+00:02:16.434 --> 00:02:21.471
+más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar
+
+00:02:21.471 --> 00:02:26.121
+pruebas públicas, sus publicaciones en X han desatado un debate sobre si la IA
+
+00:02:26.121 --> 00:02:32.221
+ya es una amenaza para la criptografía que protege internet. Lo que dijo. Prince
+
+00:02:32.221 --> 00:02:36.859
+escribía en X a última hora del miércoles 2 de diciembre que la gente no debería ignorar
+
+00:02:36.859 --> 00:02:42.684
+ni subestimar la situación, que Cloudflare había recibido una sesión informativa sobre algo importante
+
+00:02:42.684 --> 00:02:46.176
+y que aún no podía compartir todos los detalles.
+
+00:02:46.276 --> 00:02:50.838
+De WWWhat's new: Te exigen una cuenta con IBAN español: por qué es ilegal
+
+00:02:50.838 --> 00:02:54.984
+y cómo reclamar si rechazan tu cuenta de otro país de la UE.
+
+00:02:55.084 --> 00:02:59.896
+Si una empresa, tu operadora o una administración te dice que solo acepta cuentas
+
+00:02:59.896 --> 00:03:05.059
+que empiecen por ES, está incumpliendo la ley. El Banco de España lo llama «
+
+00:03:05.059 --> 00:03:09.796
+discriminación de IBAN» y lo considera una práctica ilegal: con una cuenta en euros
+
+00:03:09.796 --> 00:03:13.559
+de cualquier banco o entidad de pago de la Unión puedes cobrar, pagar y
+
+00:03:13.559 --> 00:03:18.159
+domiciliar recibos en cualquier otro país de la UE. La norma que lo dice
+
+00:03:18.159 --> 00:03:23.871
+tiene más de una década, el Reglamento (UE) 260/2012, y aun así
+
+00:03:23.871 --> 00:03:30.546
+sigue siendo, en palabras del propio supervisor, una fuente habitual de reclamaciones. El problema
+
+00:03:30.546 --> 00:03:35.184
+ha crecido con los bancos digitales que operan con licencia de otro país.
+
+00:03:35.284 --> 00:03:42.246
+De WWWhat's new: Borrar tu cuenta de ChatGPT, Claude, Gemini o Copilot: qué desaparece,
+
+00:03:42.246 --> 00:03:45.048
+qué se queda y en qué orden hacerlo.
+
+00:03:45.148 --> 00:03:49.035
+Si quieres dejar de usar un chatbot y que no quede rastro, el orden
+
+00:03:49.035 --> 00:03:54.548
+importa: primero descarga lo que quieras conservar, después cancela la suscripción y solo al
+
+00:03:54.548 --> 00:04:00.835
+final borra. ChatGPT y Claude tienen un botón para eliminar la cuenta: OpenAI promete
+
+00:04:00.835 --> 00:04:05.798
+borrar tus datos en 30 días y Anthropic borra las conversaciones eliminadas en ese mismo
+
+00:04:05.798 --> 00:04:11.998
+plazo, ambos con excepciones. Gemini no tiene cuenta propia: lo que se borra es
+
+00:04:11.998 --> 00:04:17.023
+su historial dentro de tu cuenta de Google. Y en Copilot, eliminar todo pasa
+
+00:04:17.023 --> 00:04:21.552
+por cerrar la cuenta Microsoft entera, con lo que eso arrastra.
+
+00:04:21.652 --> 00:04:24.672
+Google, Microsoft y NVIDIA.
+
+00:04:24.772 --> 00:04:29.234
+De Xataka: Chrome da solo tres meses para retirar una pieza de los certificados
+
+00:04:29.234 --> 00:04:35.208
+HTTPS tras la alerta de la NSA. Qué cambia y a quién afecta.
+
+00:04:35.308 --> 00:04:40.095
+Cuando entramos en el banco, hacemos una compra online o leemos el correo, damos
+
+00:04:40.095 --> 00:04:44.733
+por hecho que la conexión entre nuestro navegador y la web es privada. Detrás
+
+00:04:44.733 --> 00:04:50.820
+del protocolo HTTPS hay una maquinaria invisible de firmas matemáticas que garantizan dos cosas:
+
+00:04:50.820 --> 00:04:53.970
+que la página es quien dice ser y que nadie está espiando por el
+
+00:04:53.970 --> 00:04:59.070
+camino. Ahora, Google acaba de anunciar en su blog de seguridad un cambio de
+
+00:04:59.070 --> 00:05:05.033
+calado en esa maquinaria para el próximo 15 de marzo de 2027. A partir de ese
+
+00:05:05.033 --> 00:05:09.533
+día, Chrome dejará de confiar por defecto en las Autoridades de Certificación (CA) que
+
+00:05:09.533 --> 00:05:18.552
+utilicen claves basadas en el algoritmo ECDSA P-256 (también conocido como secp256r1).
+
+00:05:18.652 --> 00:05:23.714
+De Xataka: El interrogatorio del senado de EEUU a Jensen Huang deja una duda
+
+00:05:23.714 --> 00:05:27.408
+en el aire: en qué posición queda Nvidia ahora.
+
+00:05:27.508 --> 00:05:31.845
+Jensen Huang no ha pasado el mejor mes de su vida. Ha pasado de
+
+00:05:31.845 --> 00:05:35.158
+ser el directivo con el que todos querían hacerse la foto a una piedra
+
+00:05:35.158 --> 00:05:40.383
+en el zapato para altos cargos políticos de y de seguridad en EEUU. Huang
+
+00:05:40.383 --> 00:05:44.820
+recuperó su puesto al frente de Nvidia, pero ahora toca dar las explicaciones en
+
+00:05:44.820 --> 00:05:49.820
+público ante el Senado de Estados Unidos. La sesión duró más de tres horas
+
+00:05:49.820 --> 00:05:54.358
+y no convenció a los senadores. Ahora hay en juego bastante más que la
+
+00:05:54.358 --> 00:05:59.033
+vida privada del directivo: está en juego la posición de privilegio que ocupaba Nvidia
+
+00:05:59.033 --> 00:06:05.256
+antes del sainete protagonizado por Huang. Una audiencia que abre más frentes.
+
+00:06:05.356 --> 00:06:10.143
+De Xataka: Jensen Huang se justifica ante un senado que no da tregua: "Creo
+
+00:06:10.143 --> 00:06:13.968
+que se están pasando de contrabando equipos con nuestros chips".
+
+00:06:14.068 --> 00:06:19.093
+Hace apenas tres semanas, Jensen Huang dejaba la dirección de Nvidia por un escándalo
+
+00:06:19.093 --> 00:06:24.043
+que mezcla relaciones personales, sospechas de espionaje y el negocio más codiciado de la
+
+00:06:24.043 --> 00:06:29.055
+industria de la IA. Huang ya ha recuperado su puesto al frente de Nvidia,
+
+00:06:29.055 --> 00:06:34.193
+pero las preguntas siguen ahí el Senado estaba deseando obtener una respuesta. Hoy le
+
+00:06:34.193 --> 00:06:39.068
+ha tocado responderlas en público ante el Comité Bancario del Senado de Estados Unidos,
+
+00:06:39.068 --> 00:06:44.855
+que supervisa los controles de exportación. Tanto republicanos como demócratas han puesto en duda
+
+00:06:44.855 --> 00:06:48.205
+lo que sabía, lo que contó y su diligencia en la custodia de la
+
+00:06:48.205 --> 00:06:52.880
+información clasificada de una de las empresas más estratégicas para la economía y la
+
+00:06:52.880 --> 00:06:55.368
+seguridad de EEUU.
+
+00:06:55.468 --> 00:06:57.240
+Linux.
+
+00:06:57.340 --> 00:07:03.432
+De MuyLinux: Microsoft prueba el compilador de shaders de Mesa en Xbox Series.
+
+00:07:03.532 --> 00:07:06.669
+El trabajo de Valve y la comunidad de Mesa en la pila gráfica de
+
+00:07:06.669 --> 00:07:11.707
+Linux acaba de dar un salto inesperado hacia el ecosistema de consolas de Microsoft.
+
+00:07:11.707 --> 00:07:17.144
+Como lo lees. Resulta que los de Redmond han incorporado ACO, el compilador de
+
+00:07:17.144 --> 00:07:23.582
+sombreadores de Mesa, como opción experimental para los desarrolladores de Xbox Series X|S.
+
+00:07:23.582 --> 00:07:27.744
+Lo cuentan en el blog de desarrollo de Xbox, si bien el movimiento viene
+
+00:07:27.744 --> 00:07:32.432
+de antes: el compilador se introdujo en el lanzamiento de octubre del Microsoft Game
+
+00:07:32.432 --> 00:07:38.469
+Development Kit (GDK), aunque también se puede utilizar con versiones anteriores del kit, solo
+
+00:07:38.469 --> 00:07:41.808
+para el hardware de Xbox Series X|S.
+
+00:07:41.908 --> 00:07:48.495
+De Linux Adictos: ¿Tus apps en SteamOS (u otra inmutable) no aparecen en español?
+
+00:07:48.495 --> 00:07:50.232
+Prueba esto.
+
+00:07:50.332 --> 00:07:54.682
+Los sistemas operativos con base Linux funcionan muy bien, pero está claro que no
+
+00:07:54.682 --> 00:07:59.769
+son para todos. Ni siquiera aquellos que están hechos para la mayoría, como se
+
+00:07:59.769 --> 00:08:03.719
+supone que debería ser un SteamOS que debe facilitar las cosas para los que
+
+00:08:03.719 --> 00:08:08.644
+quieren jugar en un sistema con el kernel. SteamOS tiene un modo juego desde
+
+00:08:08.644 --> 00:08:14.444
+donde, valga la redundancia, jugamos, y se hace casi como si fuera una consola,
+
+00:08:14.444 --> 00:08:18.282
+por lo menos con los verificados, pero también un modo escritorio que es muy
+
+00:08:18.282 --> 00:08:24.732
+diferente. El modo escritorio de SteamOS es un sistema operativo con base Linux completo,
+
+00:08:24.732 --> 00:08:26.448
+pero inmutable.
+
+00:08:26.548 --> 00:08:28.584
+Más tecnología.
+
+00:08:28.684 --> 00:08:33.609
+De Hipertextual: Apple premia a las mejores apps de iPhone, iPad y Mac: los
+
+00:08:33.609 --> 00:08:37.296
+ganadores de los App Store Awards 2026.
+
+00:08:37.396 --> 00:08:41.946
+Como ya es costumbre de cada cierre de calendario, Apple ha anunciado los ganadores
+
+00:08:41.946 --> 00:08:47.558
+de los App Store Awards 2026. De esta manera, los de Cupertino han coronado
+
+00:08:47.558 --> 00:08:52.446
+a las mejores aplicaciones del año para iPhone, iPad, Mac y demás plataformas de
+
+00:08:52.446 --> 00:08:57.283
+hardware de la marca. Apple menciona que los ganadores de cada categoría de los
+
+00:08:57.283 --> 00:09:03.946
+App Store Awards 2026 han salido de una selección de 45 finalistas. Los responsables de
+
+00:09:03.946 --> 00:09:08.421
+la elección toman en cuenta diferentes parámetros y aristas, entre los que se incluyen
+
+00:09:08.421 --> 00:09:12.683
+el diseño, la excelencia técnica y el impacto que el software logra entre sus
+
+00:09:12.683 --> 00:09:17.908
+usuarios. La gran novedad de los App Store Awards 2026 es que la mejor
+
+00:09:17.908 --> 00:09:21.936
+app de iPhone del año fue (Not Boring) Camera.
+
+00:09:22.036 --> 00:09:26.598
+De Infobae: Elon Musk predice el fin del dinero en 10 años por la abundancia
+
+00:09:26.598 --> 00:09:30.168
+energética: no más billetes ni monedas.
+
+00:09:30.268 --> 00:09:34.830
+Elon Musk afirmó durante la Junta Anual de Accionistas 2026 de Tesla que el
+
+00:09:34.830 --> 00:09:41.055
+dinero convencional podría dejar de ser relevante dentro de 10 años. El empresario vinculó esa
+
+00:09:41.055 --> 00:09:47.093
+proyección con un crecimiento acelerado de la generación de energía. Según explicó, si la
+
+00:09:47.093 --> 00:09:52.818
+capacidad energética se triplicara cada año, podría alcanzar cerca de un petavatio de energía (
+
+00:09:52.818 --> 00:09:58.280
+millón de gigavatios o mil billones de vatios) en una década. Musk calculó que
+
+00:09:58.280 --> 00:10:03.755
+esa cifra representaría entre 1.000 y 2.000 veces más energía que la electricidad generada actualmente
+
+00:10:03.755 --> 00:10:08.993
+por Estados Unidos. A su juicio, una economía mil veces mayor que la actual
+
+00:10:08.993 --> 00:10:12.432
+podría satisfacer por completo la demanda humana.
+
+00:10:12.532 --> 00:10:18.192
+De MuyComputer: ASUS y GIGABYTE anuncian sus placas base para Intel Nova Lake.
+
+00:10:18.292 --> 00:10:22.329
+ASUS y GIGABYTE han comenzado a mostrar sus nuevas placas base para Intel Nova
+
+00:10:22.329 --> 00:10:26.904
+Lake, la próxima generación de procesadores que el gigante del chip estrenará en el
+
+00:10:26.904 --> 00:10:32.892
+CES 2027 y que como sabes serán incompatibles con las placas actuales. La serie
+
+00:10:32.892 --> 00:10:32.893
+Nova Lake-S, los próximos procesadores de Intel para computadoras de sobremesa, ya no son un secreto. Intel ha confirmado esta semana la celebración de un evento especial en la feria de Las Vegas para presentarlos el 5 de enero. Las características principales son conocidas y si te interesa te recomendamos este especial donde revisamos a fondo estos Core Ultra serie 4000.
+
+00:10:32.332 --> 00:10:37.119
+De Wired en español: El espinoso problema de comprobar si una IA realmente resolvió
+
+00:10:37.119 --> 00:10:39.384
+una cuestión matemática.
+
+00:10:39.484 --> 00:10:44.459
+Un grupo de investigadores ha creado un sistema denominado “HumanLean” capaz de verificar las
+
+00:10:44.459 --> 00:10:50.096
+soluciones matemáticas generadas por la inteligencia artificial y garantizar que resulten fáciles de entender
+
+00:10:50.096 --> 00:10:52.032
+para las personas.
+
+00:10:52.132 --> 00:10:57.932
+De Xataka: Transcribe, resume y crea presentaciones con IA: así es esta grabadora de
+
+00:10:57.932 --> 00:11:01.848
+bolsillo con 16 GB y que se pega al móvil.
+
+00:11:01.948 --> 00:11:07.223
+Grabar una reunión, una entrevista o una clase universitaria es fácil, el problema llega
+
+00:11:07.223 --> 00:11:11.373
+después cuando hay que escuchar de nuevo el audio, extraer las ideas clave y
+
+00:11:11.373 --> 00:11:16.435
+pasarlas a limpio. Para automatizar esa parte sin depender de tener una app abierta
+
+00:11:16.435 --> 00:11:21.485
+en el móvil, un dispositivo que puede ayudarte es esta Comu Action Pro. Se
+
+00:11:21.485 --> 00:11:25.460
+trata de una grabadora dedicada del tamaño de una tarjeta que se puede adherir
+
+00:11:25.460 --> 00:11:33.473
+magnéticamente a la parte trasera de tu smartphone. Su precio es de 179,99 euros, pero
+
+00:11:33.473 --> 00:11:40.872
+ahora tiene un cupón de 72 euros y te la puedes llevar por 137,99 euros.
+
+00:11:40.972 --> 00:11:45.000
+Ahora, las noticias en inglés, para practicar.
+
+00:11:45.105 --> 00:11:48.072
+And now, the news in English.
+
+00:11:48.177 --> 00:11:50.808
+Artificial intelligence.
+
+00:11:50.913 --> 00:11:56.688
+From The Verge: DoorDash systems were hacked using ‘automated AI tools’.
+
+00:11:56.793 --> 00:12:02.057
+DoorDash has revealed a data breach that exposed the address and contact information of
+
+00:12:02.057 --> 00:12:07.854
+its users after being hit by a cyberattack in November. According to the notice
+
+00:12:07.854 --> 00:12:14.674
+released by DoorDash, hackers accessed its systems using "automated AI tools," and users who
+
+00:12:14.674 --> 00:12:21.688
+have had their information exposed have been directly contacted. "The user data impacted varied,
+
+00:12:21.688 --> 00:12:27.868
+but the vast majority was contact information such as names, email addresses, phone numbers,
+
+00:12:27.868 --> 00:12:35.104
+and delivery addresses or drop-off locations," DoorDash said. "For a relatively small subset of
+
+00:12:35.104 --> 00:12:41.188
+Dashers, the number of deliveries made or assigned, date of first delivery, and information
+
+00:12:41.188 --> 00:12:45.696
+regarding … Read the full story at The Verge.
+
+00:12:45.801 --> 00:12:51.246
+From The Verge: AI video can now reframe reality, making it harder than ever
+
+00:12:51.246 --> 00:12:53.352
+to tell what’s real.
+
+00:12:53.457 --> 00:12:59.296
+AI-generated video isn't real. But how would you feel about a video that started
+
+00:12:59.296 --> 00:13:04.240
+with real footage, showed you real people, but also presented them from fake camera
+
+00:13:04.240 --> 00:13:12.949
+angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual
+
+00:13:12.949 --> 00:13:17.532
+footage shot in the real world to anchor the video they create, resulting in
+
+00:13:17.532 --> 00:13:23.893
+something neither entirely real nor entirely AI fake. One guy with an iPhone can
+
+00:13:23.893 --> 00:13:29.449
+now shoot selfie video from a tripod, toss it into an AI video platform,
+
+00:13:29.449 --> 00:13:35.879
+then generate multiple camera angles and even aerial shots without ever moving a camera.
+
+00:13:35.879 --> 00:13:41.310
+For better and for worse, these videos feel a lot more real than something …
+
+00:13:41.310 --> 00:13:44.208
+Read the full story at The Verge.
+
+00:13:44.313 --> 00:13:48.432
+From The Verge: Silicon Valley, is this your king?
+
+00:13:48.537 --> 00:13:52.995
+You know, I was told by a lot of AI-boosters that Jensen Huang was
+
+00:13:52.995 --> 00:13:59.593
+an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without
+
+00:13:59.593 --> 00:14:04.959
+him, that he was ferociously competent and had negotiated supply chain deals no one
+
+00:14:04.959 --> 00:14:10.487
+else possibly could. And what I saw in the Senate Banking Committee testimony was
+
+00:14:10.487 --> 00:14:14.626
+a man who professed to know almost nothing about the company he founded and
+
+00:14:14.626 --> 00:14:19.529
+led, a smol bean who made a widdle sex oopsie, and who couldn't possibly
+
+00:14:19.529 --> 00:14:24.557
+know anything about where Nvidia's chips were going because he was busy… uh… fucking
+
+00:14:24.557 --> 00:14:34.959
+subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly … Read the full story
+
+00:14:34.959 --> 00:14:36.720
+at The Verge.
+
+00:14:36.825 --> 00:14:42.216
+From The Verge: Rumors of the encryption AI apocalypse keep coming.
+
+00:14:42.321 --> 00:14:49.813
+The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare
+
+00:14:49.813 --> 00:14:55.910
+CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a
+
+00:14:55.910 --> 00:15:02.952
+popular X post. More advanced encryption standards are needed "as soon as possible," declared
+
+00:15:02.952 --> 00:15:07.952
+a group of some of the world's most powerful tech companies. Rumors of the
+
+00:15:07.952 --> 00:15:13.896
+end of encryption don't seem to be dying down. Over the weekend, fears swirled
+
+00:15:13.896 --> 00:15:20.771
+that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things
+
+00:15:20.771 --> 00:15:29.229
+weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare,
+
+00:15:29.229 --> 00:15:33.456
+and … Read the full story at The Verge.
+
+00:15:33.561 --> 00:15:40.080
+From The Verge: OpenAI slapped with a human rights complaint over its climate pollution.
+
+00:15:40.185 --> 00:15:45.074
+OpenAI is failing to prevent "human rights harms" brought on by the effects of
+
+00:15:45.074 --> 00:15:50.741
+energy-hungry AI data centers on climate change, a new complaint filed with the United
+
+00:15:50.741 --> 00:15:57.246
+Nations Human Rights Council alleges. The complaint makes the case that OpenAI is "failing
+
+00:15:57.246 --> 00:16:01.718
+to take adequate action to prevent or mitigate the human rights harms to which
+
+00:16:01.718 --> 00:16:08.330
+its activities and services contribute through climate change." The company's plans to increase data
+
+00:16:08.330 --> 00:16:12.857
+center capacity through the end of the decade will create as much climate pollution
+
+00:16:12.857 --> 00:16:19.607
+as Ireland and Norway combined in a year, fueling climate disasters, the groups allege.
+
+00:16:19.607 --> 00:16:25.920
+The complaint, filed by international … Read the full story at The Verge.
+
+00:16:26.025 --> 00:16:32.160
+From The Verge: Google has a new game-making tool for ‘co-creation’ with AI.
+
+00:16:32.265 --> 00:16:38.237
+Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for "
+
+00:16:38.237 --> 00:16:44.882
+co-creation with AI," according to a blog post. Pillowfort powered by the Gemini 4
+
+00:16:44.882 --> 00:16:51.687
+model family, and lets people build, iterate on, and publish 2D and 3D games.
+
+00:16:51.687 --> 00:16:57.757
+Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo
+
+00:16:57.757 --> 00:17:04.160
+Games) and Plai have already used Pillowfort to build games. Here's what's available with
+
+00:17:04.160 --> 00:17:09.701
+Pillowfort today, per Google: Start with a plan, your own art, or both: Kick
+
+00:17:09.701 --> 00:17:15.868
+off with a few guided questions about your concept, mechanics, player, and visual style,
+
+00:17:15.868 --> 00:17:21.936
+or upload your own hand-drawn ske … Read the full story at The Verge.
+
+00:17:22.041 --> 00:17:27.360
+From Wired: AI Kids Toys Are Close to Extinction This Christmas.
+
+00:17:27.465 --> 00:17:32.743
+Delisted on Amazon, soon to be banned in New York and California, and pivoting
+
+00:17:32.743 --> 00:17:38.376
+toward the elderly, AI toy makers don’t have much holiday cheer left.
+
+00:17:38.481 --> 00:17:44.820
+From Wired: AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It
+
+00:17:44.820 --> 00:17:46.632
+With AI.
+
+00:17:46.737 --> 00:17:52.557
+Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and
+
+00:17:52.557 --> 00:17:56.184
+ensure they’re easily digestible for humans.
+
+00:17:56.289 --> 00:18:00.576
+From Wired: Jensen Huang’s Story Keeps Changing.
+
+00:18:00.681 --> 00:18:06.278
+The Nvidia CEO spent three hours on Thursday trying to convince US senators that
+
+00:18:06.278 --> 00:18:10.248
+he is neither dishonest nor dangerously naive.
+
+00:18:10.353 --> 00:18:16.464
+From Wired: That Dystopian AI Breakup Service Is Actually a Marketing Stunt.
+
+00:18:16.569 --> 00:18:22.491
+Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s
+
+00:18:22.491 --> 00:18:27.200
+a fake startup promoting a horror film—but the future it imagines is already
+
+00:18:27.200 --> 00:18:28.632
+here.
+
+00:18:28.737 --> 00:18:33.720
+From Wired: The Jensen Huang Scandal Has Only Gotten Worse.
+
+00:18:33.825 --> 00:18:40.436
+As the Nvidia CEO spends his week testifying before Congress, more information has emerged
+
+00:18:40.436 --> 00:18:44.376
+about his and Nvidia’s alleged entanglements.
+
+00:18:44.481 --> 00:18:50.537
+From ZDNet: Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting
+
+00:18:50.537 --> 00:18:52.152
+records.
+
+00:18:52.257 --> 00:18:57.090
+Screenless fitness bands are more popular than ever – and they have a surprising new
+
+00:18:57.090 --> 00:18:58.536
+leader.
+
+00:18:58.641 --> 00:19:05.328
+From ZDNet: This new iPhone Photos feature will fix your biggest problem with Favorites.
+
+00:19:05.433 --> 00:19:10.953
+Need a more effective way to organize your thousands of photos and videos? Try
+
+00:19:10.953 --> 00:19:14.256
+this new iOS 27 feature.
+
+00:19:14.361 --> 00:19:19.750
+From ZDNet: The GTA VI Infinite Money Glitch is real – but likely not for
+
+00:19:19.750 --> 00:19:21.216
+long.
+
+00:19:21.321 --> 00:19:26.502
+Players have already found several exploits and glitches since launch, but this one is
+
+00:19:26.502 --> 00:19:30.912
+the most profitable. Here’s how it works.
+
+00:19:31.017 --> 00:19:38.503
+From ZDNet: 42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for
+
+00:19:38.503 --> 00:19:40.128
+yourself.
+
+00:19:40.233 --> 00:19:47.169
+The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how
+
+00:19:47.169 --> 00:19:51.648
+to have GPTZero’s Chrome tool scan content as you scroll.
+
+00:19:51.753 --> 00:19:58.059
+From ZDNet: I tried 3 popular Linux tiling window managers – and found one anyone
+
+00:19:58.059 --> 00:19:59.784
+can use.
+
+00:19:59.889 --> 00:20:05.306
+Tiling window managers can make your Linux desktop more efficient, and Niri makes the
+
+00:20:05.306 --> 00:20:10.872
+experience accessible to almost anyone. Here’s why.
+
+00:20:10.977 --> 00:20:17.208
+From OpenAI: Expanding AI access for California’s public servants.
+
+00:20:17.313 --> 00:20:24.008
+Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform
+
+00:20:24.008 --> 00:20:30.648
+fee per user and 50% off usage. Learn how to request a quote.
+
+00:20:30.753 --> 00:20:38.760
+From Google DeepMind: Accurate scientific data curation and citation verification with Google Antigravity.
+
+00:20:38.865 --> 00:20:46.608
+New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
+
+00:20:46.713 --> 00:20:52.560
+From Hugging Face: Ash: a leading Physical AI model built for the edge.
+
+00:20:52.665 --> 00:21:00.144
+From Simon Willison: Creating tables and data entry in Datasette (Datasette Advent Day 3).
+
+00:21:00.249 --> 00:21:04.999
+In this video I used this uvx command to launch Datasette without needing to
+
+00:21:04.999 --> 00:21:10.638
+first install it: uvx --pre datasette sightings.db --create --root The --pre gets
+
+00:21:10.638 --> 00:21:15.880
+me the latest Datasette alpha, --create causes it to create that sightings.db
+
+00:21:15.880 --> 00:21:19.824
+database if it does not yet exist, and the --root option gives me a
+
+00:21:19.824 --> 00:21:24.130
+URL in my terminal I can use to sign in as root, ensuring I
+
+00:21:24.130 --> 00:21:30.532
+have the permissions needed to create and alter tables and insert data. Tags: youtube,
+
+00:21:30.532 --> 00:21:32.280
+datasette
+
+00:21:32.385 --> 00:21:35.832
+Google, Microsoft and NVIDIA.
+
+00:21:35.937 --> 00:21:40.752
+From The Verge: Googlebooks now let you remap Caps Lock.
+
+00:21:40.857 --> 00:21:45.579
+Google has addressed a notable gripe on Googlebook devices: you can now have a
+
+00:21:45.579 --> 00:21:51.821
+dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The
+
+00:21:51.821 --> 00:21:58.710
+December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced
+
+00:21:58.710 --> 00:22:03.210
+the usual Caps Lock key and instead required you to hold the function key
+
+00:22:03.210 --> 00:22:09.210
+and tap Quick Insert to access Caps Lock functionality. This is a nuisance for
+
+00:22:09.210 --> 00:22:14.877
+anyone who prefers having a direct Caps Lock button, but Google previously didn't support
+
+00:22:14.877 --> 00:22:20.779
+the ability to remap Quick Insert. Now you can do so, alongside the G
+
+00:22:20.779 --> 00:22:27.071
+key, by adjusting the "Modifier keys" option in settings. Read the full story at
+
+00:22:27.071 --> 00:22:28.728
+The Verge.
+
+00:22:28.833 --> 00:22:33.930
+From The Verge: Xbox’s next Halo game is being built by Fortnite and Call
+
+00:22:33.930 --> 00:22:36.072
+of Duty veterans.
+
+00:22:36.177 --> 00:22:41.385
+Activision is revealing the new studio that will create the next flagship installment in
+
+00:22:41.385 --> 00:22:48.849
+the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio,
+
+00:22:48.849 --> 00:22:56.877
+after originally being founded in 2022 to build multiplayer action-adventure games. "From the beginning, our
+
+00:22:56.877 --> 00:23:01.627
+commitment has been to assemble a purpose-built team to shape the future of Halo,"
+
+00:23:01.627 --> 00:23:09.058
+says Rob Kostich, president of Activision. "The Methodical Games team brings together industry veterans
+
+00:23:09.058 --> 00:23:16.669
+known for gameplay and player experiences that have defined generations." The Raleigh, North Carolina-based
+
+00:23:16.669 --> 00:23:22.530
+studio was originally founded by nine industry veterans … Read the full story at The
+
+00:23:22.530 --> 00:23:24.096
+Verge.
+
+00:23:24.201 --> 00:23:29.304
+From The Verge: Xbox is cracking down on achievement stacking.
+
+00:23:29.409 --> 00:23:35.409
+Xbox is announcing several changes today that are largely geared toward developers, with one
+
+00:23:35.409 --> 00:23:40.242
+update intended to tamp down on giving players a way to get duplicate achievements
+
+00:23:40.242 --> 00:23:45.595
+from different versions of the same game. "Achievements are a record of what players
+
+00:23:45.595 --> 00:23:51.304
+have accomplished, and that record should mean something," Xbox CTO Scott Van Vliet says
+
+00:23:51.304 --> 00:23:57.887
+in a blog post. "We're updating our Store, Achievement, and Gamerscore policies to protect
+
+00:23:57.887 --> 00:24:05.095
+it, starting with ending duplicate Achievements for the same experience across platforms." As reported
+
+00:24:05.095 --> 00:24:12.081
+by TrueAchievements, developers can release different Xbox One, Xbox Series X / S, and
+
+00:24:12.081 --> 00:24:17.280
+PC versions of a … Read the full story at The Verge.
+
+00:24:17.385 --> 00:24:25.056
+From Google Blog: Googlebook’s December update makes organizing, multitasking, and gaming easier.
+
+00:24:25.161 --> 00:24:32.231
+Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game
+
+00:24:32.231 --> 00:24:36.072
+Controls. See what's new.
+
+00:24:36.177 --> 00:24:43.488
+From Google Blog: Try Pillowfort, an experimental game creation tool built with game creators.
+
+00:24:43.593 --> 00:24:49.718
+Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting
+
+00:24:49.718 --> 00:24:53.088
+playable 2D and 3D games.
+
+00:24:53.193 --> 00:24:59.110
+From NVIDIA Blog: NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One
+
+00:24:59.110 --> 00:25:00.744
+Computer’.
+
+00:25:00.849 --> 00:25:05.988
+When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the
+
+00:25:05.988 --> 00:25:13.863
+components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to
+
+00:25:13.863 --> 00:25:20.105
+DPUs, NICs and switches — he sees one thing. “I see a single unit of
+
+00:25:20.105 --> 00:25:25.952
+computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one
+
+00:25:25.952 --> 00:25:31.813
+computer.” The network is the connective tissue that turns those components from a server
+
+00:25:31.813 --> 00:25:38.882
+farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed
+
+00:25:38.882 --> 00:25:44.341
+five networks to make it happen. The networks each have a specific role but
+
+00:25:44.341 --> 00:25:51.600
+are designed together, Shainer continued. NVIDIA may not be done adding networks.
+
+00:25:51.705 --> 00:25:57.622
+From NVIDIA Blog: Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on
+
+00:25:57.622 --> 00:26:00.624
+Data Centers That Work With the Grid.
+
+00:26:00.729 --> 00:26:06.082
+The grid is built for rush hour. Traditional data centers work like a light
+
+00:26:06.082 --> 00:26:13.012
+switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on
+
+00:26:13.012 --> 00:26:18.915
+or off. The next generation can work more like a dimmer, easing demand when
+
+00:26:18.915 --> 00:26:24.768
+the grid is under strain and increasing computing activity when more power is available.
+
+00:26:24.873 --> 00:26:33.048
+From NVIDIA Developer: Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization.
+
+00:26:33.153 --> 00:26:41.486
+In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key
+
+00:26:41.486 --> 00:26:47.881
+measures of ML training efficiency. But how do we measure them at scale? This
+
+00:26:47.881 --> 00:26:54.798
+post introduces Tensor Flop Utilization (TFU), a proxy for MFU that comes from GPU
+
+00:26:54.798 --> 00:27:00.089
+telemetry instead of a FLOPs formula, so it can be collected across large fleets
+
+00:27:00.089 --> 00:27:06.216
+of NVIDIA GPUs. For the full method and validation results…
+
+00:27:06.321 --> 00:27:08.208
+Programming.
+
+00:27:08.313 --> 00:27:12.744
+From GitHub Blog: How do you build securely when AI is writing more of
+
+00:27:12.744 --> 00:27:14.352
+the code?
+
+00:27:14.457 --> 00:27:20.060
+Your agent has finished making a change. The tests pass, and the code looks
+
+00:27:20.060 --> 00:27:25.310
+plausible, but you don't have the time to closely review every line. How do
+
+00:27:25.310 --> 00:27:31.740
+you know what you're shipping is secure? AI agents are accelerating software development, but
+
+00:27:31.740 --> 00:27:40.671
+they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies. As
+
+00:27:40.671 --> 00:27:49.629
+AI-generated code scales across repositories and languages, security becomes increasingly critical. From January to
+
+00:27:49.629 --> 00:27:59.004
+October 2026, GitHub detected over 200 million vulnerabilities, based on internal data. This represents a
+
+00:27:59.004 --> 00:28:05.928
+100% increase year over year, underscoring the growing need to secure code at scale.
+
+00:28:06.033 --> 00:28:07.824
+Python.
+
+00:28:07.929 --> 00:28:14.616
+From Real Python: Amazon Releases a Giant Coding AI That Anyone Can Download.
+
+00:28:14.721 --> 00:28:22.888
+Real Python AI News · Weekly edition · The week of November 28–December 4, 2026 Stop Falling Behind
+
+00:28:22.888 --> 00:28:30.685
+on AI. Catch Up in Five Minutes. New models, new prices, new agent tools,
+
+00:28:30.685 --> 00:28:35.852
+all the time. Our new AI newsletter gives you the handful of stories you
+
+00:28:35.852 --> 00:28:43.338
+actually need as a developer. Free, straight from the Real Python team. New models,
+
+00:28:43.338 --> 00:28:49.532
+new prices, new agent tools, all the time. Our new AI newsletter gives you
+
+00:28:49.532 --> 00:28:55.143
+the handful of stories you actually need as a developer. Free, straight from the
+
+00:28:55.143 --> 00:29:03.699
+Real Python team. Unsubscribe anytime. This week, big companies hand out AI models anyone
+
+00:29:03.699 --> 00:29:08.504
+can download and run, while the tools programmers use every day get new names
+
+00:29:08.504 --> 00:29:10.776
+and faster checks.
+
+00:29:10.881 --> 00:29:12.648
+Linux.
+
+00:29:12.753 --> 00:29:20.976
+From OMG! Ubuntu: Snap store’s slop uploader returns under 8 new publisher names.
+
+00:29:21.081 --> 00:29:26.962
+Hundreds of apps flooded the Snap store last month, before being pulled. Now they’re
+
+00:29:26.962 --> 00:29:33.406
+creeping back under a bunch of generic-sounding publisher names. Over 100 new apps have
+
+00:29:33.406 --> 00:29:40.378
+re-appeared in recent days. The share the same template UI and name-dropping store descriptions,
+
+00:29:40.378 --> 00:29:44.712
+and most include a prominent donation banner that links to the same account as
+
+00:29:44.712 --> 00:29:50.614
+November’s batch. I don’t know why the first wave, 400+ apps from 4
+
+00:29:50.614 --> 00:29:57.142
+accounts, got removed from the Snap Store after my article. Perhaps Canonical flushed ’em
+
+00:29:57.142 --> 00:30:03.503
+away, or maybe the “developer” behind them had second thoughts… Either way, they’ve begun
+
+00:30:03.503 --> 00:30:05.232
+to return.
+
+00:30:05.337 --> 00:30:07.560
+More tech news.
+
+00:30:07.665 --> 00:30:16.440
+From Ars Technica: NSA advises immediate transition to quantum-safe crypto. What you should know.
+
+00:30:16.545 --> 00:30:22.781
+The US National Security Agency on Wednesday issued a statement advising the immediate transition
+
+00:30:22.781 --> 00:30:29.509
+to post-quantum cryptography. The world has known for decades that once quantum computers reach
+
+00:30:29.509 --> 00:30:34.412
+a certain maturity threshold, they will be able to break RSA and Elliptic Curve
+
+00:30:34.412 --> 00:30:41.287
+cryptosystems, which form the linchpin for most of today's security controls. The arrival of
+
+00:30:41.287 --> 00:30:46.134
+Q-day, as this future event has come to be known, has been under debate
+
+00:30:46.134 --> 00:30:50.745
+for nearly as long, with some people saying it's still decades out and others
+
+00:30:50.745 --> 00:30:53.688
+warning that it's much more imminent.
+
+00:30:53.793 --> 00:30:56.400
+GitHub repositories.
+
+00:30:56.505 --> 00:31:01.008
+Repository Claude BugHunter, by elementalsouls.
+
+00:31:01.113 --> 00:31:06.933
+A Claude Code skill bundle for bug hunting and external red-team work - 85 skills,
+
+00:31:06.933 --> 00:31:16.521
+16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise
+
+00:31:16.521 --> 00:31:20.616
+identity + infrastructure attack matrices.
+
+00:31:20.721 --> 00:31:24.840
+Repository CLI Anything, by HKUDS.
+
+00:31:24.945 --> 00:31:30.408
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub
+
+00:31:30.513 --> 00:31:34.320
+Repository minimind, by jingyaogong.
+
+00:31:34.425 --> 00:31:40.944
+0 64M Train your own 64M LLM from scratch in 2 hours.
+
+00:31:41.049 --> 00:31:45.192
+Repository plannotator, by backnotprop.
+
+00:31:45.297 --> 00:31:49.978
+The workspace to stay in the loop and on top of agents - shape, decide,
+
+00:31:49.978 --> 00:31:55.533
+plan, annotate, review code, share with team, and send all feedback to agents with
+
+00:31:55.533 --> 00:31:57.312
+one click.
+
+00:31:57.417 --> 00:32:01.776
+Repository stitch skills, by google-labs-code.
+
+00:32:01.881 --> 00:32:07.734
+A library of Agent Skills designed to work with the Stitch MCP server. Each
+
+00:32:07.734 --> 00:32:13.498
+skill follows the Agent Skills open standard, for compatibility with coding agents such as
+
+00:32:13.498 --> 00:32:18.816
+Antigravity, Gemini CLI, Claude Code, Cursor.
+
+00:32:18.921 --> 00:32:26.393
+From Hacker News: Google sent me to collections: GCP's 20-min AI alert fired 10h late (
+
+00:32:26.393 --> 00:32:29.352
+$76K bill).
+
+00:32:29.457 --> 00:32:34.368
+From Hacker News: Avoiding embarrassment is getting expensive.
+
+00:32:34.473 --> 00:32:39.408
+From Hacker News: Intellectual Debt After Generative AI.
+
+00:32:39.513 --> 00:32:43.848
+That's all for today. See you tomorrow.
+
+00:32:43.948 --> 00:32:48.523
+Eso es todo por hoy en Radio Tecno. Los enlaces y el texto están
+
+00:32:48.523 --> 00:32:52.584
+en las notas del episodio. Hasta mañana.

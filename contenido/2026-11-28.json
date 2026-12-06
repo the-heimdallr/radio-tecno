@@ -1,0 +1,357 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le está pagando la fábrica",
+   "titulo_original": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le está pagando la fábrica",
+   "enlace": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
+   "titulo_original": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
+   "enlace": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
+   "titulo_original": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
+   "enlace": "https://www.xataka.com/robotica-e-ia/revuelo-t3-code-programar-ia-explicado-software-open-source-que-usa-telemetria-para-identificar-al-usuario",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "SAP confirma un incidente de seguridad tras informaciones sobre una intrusión en GitHub",
+   "titulo_original": "SAP confirma un incidente de seguridad tras informaciones sobre una intrusión en GitHub",
+   "enlace": "https://wwwhatsnew.com/2026/11/28/sap-incidente-seguridad-intrusion-github-tokens/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Un agente de IA paga un pedido de Papa John’s directamente desde la cuenta bancaria del cliente",
+   "titulo_original": "Un agente de IA paga un pedido de Papa John’s directamente desde la cuenta bancaria del cliente",
+   "enlace": "https://wwwhatsnew.com/2026/11/28/agente-ia-paga-papa-johns-cuenta-bancaria-truelayer/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Un ciberincidente obliga a Reino Unido a desconectar servicios de prestaciones sociales",
+   "titulo_original": "Un ciberincidente obliga a Reino Unido a desconectar servicios de prestaciones sociales",
+   "enlace": "https://wwwhatsnew.com/2026/11/28/dwp-reino-unido-ciberincidente-servicios-prestaciones-desconectados/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Neuralink recibe la autorización de la FDA para probar su implante cerebral en pacientes con ELA",
+   "titulo_original": "Neuralink recibe la autorización de la FDA para probar su implante cerebral en pacientes con ELA",
+   "enlace": "https://wwwhatsnew.com/2026/11/28/neuralink-fda-ensayo-implante-cerebral-ela-link/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "MuyLinux",
+   "titulo": "Disponible Linux Mint 27 Beta con Linux 7.0, Cinnamon 6.8 y más novedades",
+   "titulo_original": "Disponible Linux Mint 27 Beta con Linux 7.0, Cinnamon 6.8 y más novedades",
+   "enlace": "https://www.muylinux.com/2026/11/27/inux-mint-27-beta/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Linux Adictos",
+   "titulo": "WINE 11.23 llega con soporte para ARM64 en macOS y 300 cambios",
+   "titulo_original": "WINE 11.23 llega con soporte para ARM64 en macOS y 300 cambios",
+   "enlace": "https://www.linuxadictos.com/wine-11-23-llega-con-soporte-para-arm64-en-macos-y-300-cambios.html",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Linux Adictos",
+   "titulo": "digiKam 9.2.0 incorpora búsqueda fotográfica con inteligencia artificial local",
+   "titulo_original": "digiKam 9.2.0 incorpora búsqueda fotográfica con inteligencia artificial local",
+   "enlace": "https://www.linuxadictos.com/digikam-9-2-0-incorpora-busqueda-fotografica-con-inteligencia-artificial-local.html",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Ubunlog",
+   "titulo": "Interacción entre los distintos componentes del ecosistema IA",
+   "titulo_original": "Interacción entre los distintos componentes del ecosistema IA",
+   "enlace": "https://ubunlog.com/interaccion-entre-los-distintos-componentes-del-ecosistema-ia/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "La historia de Bleem!, el emulador de PlayStation que lo cambió todo (y enfureció a Sony)",
+   "titulo_original": "La historia de Bleem!, el emulador de PlayStation que lo cambió todo (y enfureció a Sony)",
+   "enlace": "https://hipertextual.com/videojuegos/historia-bleem-emulador-playstation-pc/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "Linux está más cerca que nunca de ejecutar aplicaciones de macOS",
+   "titulo_original": "Linux está más cerca que nunca de ejecutar aplicaciones de macOS",
+   "enlace": "https://hipertextual.com/software/linux-esta-mas-cerca-que-nunca-de-ejecutar-aplicaciones-de-macos/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "Cómo reunir todos tus juegos de Epic Games, GOG y Amazon en una sola aplicación para Windows, Mac y Linux",
+   "titulo_original": "Cómo reunir todos tus juegos de Epic Games, GOG y Amazon en una sola aplicación para Windows, Mac y Linux",
+   "enlace": "https://hipertextual.com/guias/heroic-games-launcher-lanzador-juegos-epic-gog-amazon/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "El padre de PlayStation confiesa cómo ayudó a crear Xbox",
+   "titulo_original": "El padre de PlayStation confiesa cómo ayudó a crear Xbox",
+   "enlace": "https://hipertextual.com/videojuegos/padre-playstation-ayudo-crear-xbox-ken-kutaragi/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "No fue solo Jensen Huang: el otro ejecutivo de Nvidia con una relación que hoy investiga el FBI",
+   "titulo_original": "No fue solo Jensen Huang: el otro ejecutivo de Nvidia con una relación que hoy investiga el FBI",
+   "enlace": "https://www.infobae.com/estados-unidos/2026/11/28/no-fue-solo-jensen-huang-el-otro-ejecutivo-de-nvidia-con-una-relacion-que-hoy-investiga-el-fbi/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "El experimento que usa IA para descubrir “si existe una fuerza extraña en el universo”",
+   "titulo_original": "El experimento que usa IA para descubrir “si existe una fuerza extraña en el universo”",
+   "enlace": "https://www.infobae.com/tecno/2026/11/28/el-experimento-que-usa-ia-para-descubrir-si-existe-una-fuerza-extrana-en-el-universo/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Pinterest permitirá que los padres limiten el contenido de IA en las recomendaciones de sus hijos",
+   "titulo_original": "Pinterest permitirá que los padres limiten el contenido de IA en las recomendaciones de sus hijos",
+   "enlace": "https://www.infobae.com/tecno/2026/11/28/pinterest-permitira-que-los-padres-limiten-el-contenido-de-ia-en-las-recomendaciones-de-sus-hijos/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Cómo alargar la batería de mi celular Android: los 8 consejos de Google",
+   "titulo_original": "Cómo alargar la batería de mi celular Android: los 8 consejos de Google",
+   "enlace": "https://www.infobae.com/tecno/2026/11/28/como-alargar-la-bateria-de-mi-celular-android-los-8-consejos-de-google/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "La inteligencia artificial rescató del olvido 33 materiales que podrían definir el futuro",
+   "titulo_original": "La inteligencia artificial rescató del olvido 33 materiales que podrían definir el futuro",
+   "enlace": "https://www.infobae.com/tecno/2026/11/28/la-inteligencia-artificial-rescato-del-olvido-33-materiales-que-podrian-definir-el-futuro/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Windows 11 ofrece un controlador de Intel que Defender considera peligroso",
+   "titulo_original": "Windows 11 ofrece un controlador de Intel que Defender considera peligroso",
+   "enlace": "https://www.muycomputer.com/2026/11/28/windows-11-ofrece-un-controlador-de-intel-que-defender-considera-peligroso/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Silksong se hace a la mar: Sea of Sorrow llega gratis",
+   "titulo_original": "Silksong se hace a la mar: Sea of Sorrow llega gratis",
+   "enlace": "https://www.muycomputer.com/2026/11/28/silksong-se-hace-a-la-mar-sea-of-sorrow-llega-gratis/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Prime Video mejora clásicos con IA, pero no todo es nitidez",
+   "titulo_original": "Prime Video mejora clásicos con IA, pero no todo es nitidez",
+   "enlace": "https://www.muycomputer.com/2026/11/28/prime-video-mejora-clasicos-con-ia-pero-no-todo-es-nitidez/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "Las turbulencias aéreas eran casi imposibles de predecir, pero la IA ya está cambiando eso",
+   "titulo_original": "Las turbulencias aéreas eran casi imposibles de predecir, pero la IA ya está cambiando eso",
+   "enlace": "https://es.wired.com/articulos/las-turbulencias-aereas-eran-casi-imposibles-de-predecir-pero-la-ia-ya-esta-cambiando-eso",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "Los centros de datos irrumpen en la campaña electoral española: qué proponen los partidos sobre IA y redes sociales",
+   "titulo_original": "Los centros de datos irrumpen en la campaña electoral española: qué proponen los partidos sobre IA y redes sociales",
+   "enlace": "https://es.wired.com/articulos/elecciones-espana-centros-datos-inteligencia-artificial-redes-sociales",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "El OPPO Find X9 es el mejor móvil de gama alta de 2026 sin apellidarse Pro ni Ultra porque la gama alta también necesita saber dónde parar",
+   "titulo_original": "El OPPO Find X9 es el mejor móvil de gama alta de 2026 sin apellidarse Pro ni Ultra porque la gama alta también necesita saber dónde parar",
+   "enlace": "https://www.xataka.com/moviles/oppo-find-x9-mejor-movil-gama-alta-2026-apellidarse-pro-ultra-porque-gama-alta-tambien-necesita-saber-donde-parar",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "Ciberataque a SAP, la mayor empresa de software de Europa: el verdadero peligro está en el código",
+   "titulo_original": "Ciberataque a SAP, la mayor empresa de software de Europa: el verdadero peligro está en el código",
+   "enlace": "https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Genbeta",
+   "titulo": "Iker, ingeniero español trabajando en Suiza: \"Decidí irme de España y cobraba 50.000 € al año; el ahorro que puedo tener es mayor al que tenía allí\"",
+   "titulo_original": "Iker, ingeniero español trabajando en Suiza: \"Decidí irme de España y cobraba 50.000 € al año; el ahorro que puedo tener es mayor al que tenía allí\"",
+   "enlace": "https://www.genbeta.com/laboral/iker-ingeniero-espanol-trabajando-suiza-decidi-irme-espana-cobraba-50-000-eur-al-ano-ahorro-que-puedo-tener-mayor-al-que-tenia-alli",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "I found a DualSense deal that knocks 28% off this wireless PlayStation controller",
+   "titulo_original": "I found a DualSense deal that knocks 28% off this wireless PlayStation controller",
+   "enlace": "https://www.zdnet.com/home-and-office/playstation-5-dualsense-controller-black-friday-deal/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "Clay helps sales teams win with Codex and ChatGPT",
+   "titulo_original": "Clay helps sales teams win with Codex and ChatGPT",
+   "enlace": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+   "titulo_original": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+   "enlace": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Simon Willison",
+   "titulo": "datasette-charts 0.4a0",
+   "titulo_original": "datasette-charts 0.4a0",
+   "enlace": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Yooka-Laylee’s free upgrade is skipping Xbox",
+   "titulo_original": "Yooka-Laylee’s free upgrade is skipping Xbox",
+   "enlace": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Developer",
+   "titulo": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
+   "titulo_original": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
+   "enlace": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Python",
+   "fuente": "Real Python",
+   "titulo": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
+   "titulo_original": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
+   "enlace": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "Framework’s $99 Wireless Touchpad Keyboard is up for pre-order",
+   "titulo_original": "Framework’s $99 Wireless Touchpad Keyboard is up for pre-order",
+   "enlace": "https://www.omgubuntu.co.uk/2026/11/frameworks-wireless-touchpad-keyboard-preorder",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de Python",
+   "titulo": "odoo/odoo",
+   "titulo_original": "odoo/odoo",
+   "enlace": "https://github.com/odoo/odoo",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de Python",
+   "titulo": "agentscope-ai/agentscope",
+   "titulo_original": "agentscope-ai/agentscope",
+   "enlace": "https://github.com/agentscope-ai/agentscope",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de Python",
+   "titulo": "google-research/paper-orchestra",
+   "titulo_original": "google-research/paper-orchestra",
+   "enlace": "https://github.com/google-research/paper-orchestra",
+   "resumen": "",
+   "analisis": ""
+  }
+ ],
+ "ingles": null,
+ "modelos": []
+}

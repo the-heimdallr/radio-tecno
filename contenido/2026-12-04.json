@@ -1,0 +1,501 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Ese grupo que nunca leo por pereza ya tiene quien lo lea por mí: el nuevo agente de Telegram es mi revisor con IA",
+   "titulo_original": "Ese grupo que nunca leo por pereza ya tiene quien lo lea por mí: el nuevo agente de Telegram es mi revisor con IA",
+   "enlace": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Tenía un montón de vídeos y quería uno solo, listo para publicar. Conecté CapCut a ChatGPT para conseguirlo",
+   "titulo_original": "Tenía un montón de vídeos y quería uno solo, listo para publicar. Conecté CapCut a ChatGPT para conseguirlo",
+   "enlace": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
+   "titulo_original": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
+   "enlace": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Te exigen una cuenta con IBAN español: por qué es ilegal y cómo reclamar si rechazan tu cuenta de otro país de la UE",
+   "titulo_original": "Te exigen una cuenta con IBAN español: por qué es ilegal y cómo reclamar si rechazan tu cuenta de otro país de la UE",
+   "enlace": "https://wwwhatsnew.com/2026/12/04/discriminacion-iban-cuenta-extranjera-ue-reclamar/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Borrar tu cuenta de ChatGPT, Claude, Gemini o Copilot: qué desaparece, qué se queda y en qué orden hacerlo",
+   "titulo_original": "Borrar tu cuenta de ChatGPT, Claude, Gemini o Copilot: qué desaparece, qué se queda y en qué orden hacerlo",
+   "enlace": "https://wwwhatsnew.com/2026/12/04/borrar-cuenta-chatgpt-claude-gemini-copilot/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Chrome da solo tres meses para retirar una pieza de los certificados HTTPS tras la alerta de la NSA. Qué cambia y a quién afecta",
+   "titulo_original": "Chrome da solo tres meses para retirar una pieza de los certificados HTTPS tras la alerta de la NSA. Qué cambia y a quién afecta",
+   "enlace": "https://www.xataka.com/aplicaciones/chrome-da-solo-tres-meses-para-retirar-pieza-certificados-https-alerta-nsa-que-cambia-a-quien-afecta",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "El interrogatorio del senado de EEUU a Jensen Huang deja una duda en el aire: en qué posición queda Nvidia ahora",
+   "titulo_original": "El interrogatorio del senado de EEUU a Jensen Huang deja una duda en el aire: en qué posición queda Nvidia ahora",
+   "enlace": "https://www.xataka.com/empresas-y-economia/interrogatorio-senado-eeuu-a-jensen-huang-deja-duda-aire-que-posicion-queda-nvidia-ahora",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Jensen Huang se justifica ante un senado que no da tregua: \"Creo que se están pasando de contrabando equipos con nuestros chips\"",
+   "titulo_original": "Jensen Huang se justifica ante un senado que no da tregua: \"Creo que se están pasando de contrabando equipos con nuestros chips\"",
+   "enlace": "https://www.xataka.com/empresas-y-economia/jensen-huang-se-justifica-senado-que-no-da-tregua-creo-que-se-estan-pasando-contrabando-equipos-nuestros-chips",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "MuyLinux",
+   "titulo": "Microsoft prueba el compilador de shaders de Mesa en Xbox Series",
+   "titulo_original": "Microsoft prueba el compilador de shaders de Mesa en Xbox Series",
+   "enlace": "https://www.muylinux.com/2026/12/04/xbox-compilador-shaders-mesa/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Linux Adictos",
+   "titulo": "¿Tus apps en SteamOS (u otra inmutable) no aparecen en español? Prueba esto",
+   "titulo_original": "¿Tus apps en SteamOS (u otra inmutable) no aparecen en español? Prueba esto",
+   "enlace": "https://www.linuxadictos.com/tus-apps-en-steamos-u-otra-inmutable-no-aparecen-en-espanol-prueba-esto.html",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "Apple premia a las mejores apps de iPhone, iPad y Mac: los ganadores de los App Store Awards 2026",
+   "titulo_original": "Apple premia a las mejores apps de iPhone, iPad y Mac: los ganadores de los App Store Awards 2026",
+   "enlace": "https://hipertextual.com/apple/app-store-awards-2026-estos-son-todos-los-ganadores/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Elon Musk predice el fin del dinero en 10 años por la abundancia energética: no más billetes ni monedas",
+   "titulo_original": "Elon Musk predice el fin del dinero en 10 años por la abundancia energética: no más billetes ni monedas",
+   "enlace": "https://www.infobae.com/tecno/2026/12/04/elon-musk-predice-el-fin-del-dinero-en-10-anos-por-la-abundancia-energetica-no-mas-billetes-ni-monedas/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "ASUS y GIGABYTE anuncian sus placas base para Intel Nova Lake",
+   "titulo_original": "ASUS y GIGABYTE anuncian sus placas base para Intel Nova Lake",
+   "enlace": "https://www.muycomputer.com/2026/12/04/asus-y-gigabyte-anuncian-sus-placas-base-para-intel-nova-lake/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "El espinoso problema de comprobar si una IA realmente resolvió una cuestión matemática",
+   "titulo_original": "El espinoso problema de comprobar si una IA realmente resolvió una cuestión matemática",
+   "enlace": "https://es.wired.com/articulos/el-espinoso-problema-de-comprobar-si-una-ia-realmente-resolvio-una-cuestion-matematica",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
+   "titulo_original": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
+   "enlace": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "DoorDash systems were hacked using ‘automated AI tools’",
+   "titulo_original": "DoorDash systems were hacked using ‘automated AI tools’",
+   "enlace": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "titulo_original": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "enlace": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Silicon Valley, is this your king?",
+   "titulo_original": "Silicon Valley, is this your king?",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Rumors of the encryption AI apocalypse keep coming",
+   "titulo_original": "Rumors of the encryption AI apocalypse keep coming",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "titulo_original": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "titulo_original": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "enlace": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "AI Kids Toys Are Close to Extinction This Christmas",
+   "titulo_original": "AI Kids Toys Are Close to Extinction This Christmas",
+   "enlace": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "titulo_original": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "enlace": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Jensen Huang’s Story Keeps Changing",
+   "titulo_original": "Jensen Huang’s Story Keeps Changing",
+   "enlace": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "titulo_original": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "enlace": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "titulo_original": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "enlace": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
+   "titulo_original": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
+   "enlace": "https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "This new iPhone Photos feature will fix your biggest problem with Favorites",
+   "titulo_original": "This new iPhone Photos feature will fix your biggest problem with Favorites",
+   "enlace": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "The GTA VI Infinite Money Glitch is real – but likely not for long",
+   "titulo_original": "The GTA VI Infinite Money Glitch is real – but likely not for long",
+   "enlace": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+   "titulo_original": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+   "enlace": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
+   "titulo_original": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
+   "enlace": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "Expanding AI access for California’s public servants",
+   "titulo_original": "Expanding AI access for California’s public servants",
+   "enlace": "https://openai.com/index/expanding-ai-access-california-government",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Google DeepMind",
+   "titulo": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "titulo_original": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "enlace": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Ash: a leading Physical AI model built for the edge",
+   "titulo_original": "Ash: a leading Physical AI model built for the edge",
+   "enlace": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Simon Willison",
+   "titulo": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "titulo_original": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "enlace": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Googlebooks now let you remap Caps Lock",
+   "titulo_original": "Googlebooks now let you remap Caps Lock",
+   "enlace": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+   "titulo_original": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+   "enlace": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Xbox is cracking down on achievement stacking",
+   "titulo_original": "Xbox is cracking down on achievement stacking",
+   "enlace": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+   "titulo_original": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+   "enlace": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "Try Pillowfort, an experimental game creation tool built with game creators",
+   "titulo_original": "Try Pillowfort, an experimental game creation tool built with game creators",
+   "enlace": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "titulo_original": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "enlace": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Blog",
+   "titulo": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "titulo_original": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "enlace": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Developer",
+   "titulo": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "titulo_original": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "enlace": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "GitHub Blog",
+   "titulo": "How do you build securely when AI is writing more of the code?",
+   "titulo_original": "How do you build securely when AI is writing more of the code?",
+   "enlace": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Python",
+   "fuente": "Real Python",
+   "titulo": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+   "titulo_original": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+   "enlace": "https://realpython.com/ai-news-weekly-2026-12-04/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "Snap store’s slop uploader returns under 8 new publisher names",
+   "titulo_original": "Snap store’s slop uploader returns under 8 new publisher names",
+   "enlace": "https://www.omgubuntu.co.uk/2026/12/snap-slop-uploads-part-ii",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Ars Technica",
+   "titulo": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "titulo_original": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "enlace": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de Python",
+   "titulo": "elementalsouls/Claude-BugHunter",
+   "titulo_original": "elementalsouls/Claude-BugHunter",
+   "enlace": "https://github.com/elementalsouls/Claude-BugHunter",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de Python",
+   "titulo": "HKUDS/CLI-Anything",
+   "titulo_original": "HKUDS/CLI-Anything",
+   "enlace": "https://github.com/HKUDS/CLI-Anything",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de Python",
+   "titulo": "jingyaogong/minimind",
+   "titulo_original": "jingyaogong/minimind",
+   "enlace": "https://github.com/jingyaogong/minimind",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de la semana",
+   "titulo": "backnotprop/plannotator",
+   "titulo_original": "backnotprop/plannotator",
+   "enlace": "https://github.com/backnotprop/plannotator",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Tendencias de la semana",
+   "titulo": "google-labs-code/stitch-skills",
+   "titulo_original": "google-labs-code/stitch-skills",
+   "enlace": "https://github.com/google-labs-code/stitch-skills",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "titulo_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "enlace": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Avoiding embarrassment is getting expensive",
+   "titulo_original": "Avoiding embarrassment is getting expensive",
+   "enlace": "https://tornikeo.com/avoiding-embarrassment/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Intellectual Debt After Generative AI",
+   "titulo_original": "Intellectual Debt After Generative AI",
+   "enlace": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "resumen": "",
+   "analisis": ""
+  }
+ ],
+ "ingles": null,
+ "modelos": []
+}

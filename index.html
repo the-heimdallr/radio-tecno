@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línea de Comando · Tecnología, ciberdefensa y poder</title>
+<meta name="description" content="Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés.">
+<meta property="og:title" content="Línea de Comando · Tecnología, ciberdefensa y poder"><meta property="og:description" content="Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés."><meta property="og:type" content="article"><meta property="og:url" content="https://the-heimdallr.github.io/capa-news-podcast/"><meta property="og:image" content="https://the-heimdallr.github.io/capa-news-podcast/portada.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="alternate" type="application/rss+xml" title="Línea de Comando" href="feed.xml">
+</head><body>
+<header class="sitio"><div class="ancho">
+<img src="icono-192.png" alt=""><a class="marca" href="./">Línea de Comando</a>
+<nav><a href="./">Inicio</a><a href="archivo.html">Archivo</a><a href="./#app">App</a></nav>
+</div></header>
+<main class="ancho">
+<p class="lema">Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés.</p>
+<div class="panel"><span class="fecha">Último episodio · Sábado 5 de diciembre de 2026</span><h2><a href="blog/2026-12-05.html">Gates advierte IA como amenaza para bancos y hospitales y 21 noticias más</a></h2><audio controls preload="none" src="episodios/2026-12-05.mp3"></audio><p class="botones"><a class="boton" href="escuchar.html?e=2026-12-05">📖 Escuchar leyendo y compartir</a></p></div>
+<div class="panel" id="app">
+<h2>📲 La app de Línea de Comando</h2>
+<p>Instalala en el celular para escuchar cada mañana, leer el texto mientras suena y compartir el audio o el texto por WhatsApp.
+Es gratis, no ocupa casi lugar y no pide datos.</p>
+<p class="botones"><button id="instalar">Instalar la app</button>
+<a class="boton secundario" href="feed.xml">Feed del podcast (RSS)</a></p>
+<p class="fecha" id="ayuda"><b>Android:</b> abrí esta página en Chrome y tocá «Instalar la app» (o menú ⋮ → Instalar app).
+<b>iPhone:</b> abrila con Safari, tocá Compartir → «Agregar a pantalla de inicio».
+<b>Como podcast:</b> agregá el feed RSS en AntennaPod u otra app de podcasts.</p>
+</div>
+<script>
+// Chrome avisa (beforeinstallprompt) cuando la app se puede instalar: ahí el botón la instala directo.
+// Si no avisó (iPhone, navegador de Telegram o WhatsApp, Firefox, o ya instalada), el botón muestra los pasos.
+let pedido = null;
+const panel = document.getElementById("app"), boton = document.getElementById("instalar"), ayuda = document.getElementById("ayuda");
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedido = e; });
+addEventListener("appinstalled", () => { panel.hidden = true; });
+if (matchMedia("(display-mode: standalone)").matches) panel.hidden = true;  // ya se abrió como app
+boton.onclick = async () => {
+  if (pedido) {
+    pedido.prompt();
+    const { outcome } = await pedido.userChoice;
+    pedido = null;
+    if (outcome === "accepted") panel.hidden = true;
+    return;
+  }
+  const ua = navigator.userAgent;
+  const dentroDeApp = /Telegram|WhatsApp|Instagram|FBAN|FBAV|; wv\)/i.test(ua);
+  ayuda.className = "aviso";
+  if (/iPhone|iPad|iPod/i.test(ua)) {
+    ayuda.textContent = "En iPhone: abrí esta página en Safari, tocá el botón Compartir (el cuadrado con la flecha) y elegí «Agregar a pantalla de inicio».";
+  } else if (dentroDeApp) {
+    ayuda.textContent = "Estás en el navegador de otra app (Telegram, WhatsApp…), que no deja instalar. Tocá el menú ⋮ de arriba y elegí «Abrir en Chrome» (o en el navegador), y ahí tocá «Instalar la app» de nuevo.";
+  } else {
+    ayuda.textContent = "Tocá el menú ⋮ de Chrome (arriba a la derecha) y elegí «Instalar app» o «Agregar a la pantalla principal». Si ya la instalaste, buscala entre tus apps.";
+  }
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+<h2>Episodios anteriores</h2>
+<article class="entrada"><span class="fecha">Viernes 4 de diciembre de 2026 · 55 noticias</span><h3><a href="blog/2026-12-04.html">Ese grupo que nunca leo por pereza ya tiene quien lo lea por mí: el nuevo agente de Telegram es mi revisor con IA y 54 noticias más</a></h3></article>
+<article class="entrada"><span class="fecha">Miércoles 2 de diciembre de 2026 · 52 noticias</span><h3><a href="blog/2026-12-02.html">China ha decidido restringir las exportaciones de algunos de sus robots más avanzados y 51 noticias más</a></h3></article>
+<article class="entrada"><span class="fecha">Lunes 30 de noviembre de 2026 · 50 noticias</span><h3><a href="blog/2026-11-30.html">Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia y 49 noticias más</a></h3></article>
+<article class="entrada"><span class="fecha">Domingo 29 de noviembre de 2026 · 30 noticias</span><h3><a href="blog/2026-11-29.html">El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos y 29 noticias más</a></h3></article>
+<article class="entrada"><span class="fecha">Sábado 28 de noviembre de 2026 · 39 noticias</span><h3><a href="blog/2026-11-28.html">China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le está pagando la fábrica y 38 noticias más</a></h3></article>
+<article class="entrada"><span class="fecha">Viernes 27 de noviembre de 2026 · 47 noticias</span><h3><a href="blog/2026-11-27.html">Los chips Blackwell de Nvidia no deberían estar en China, pero han aparecido en un centro de datos de Shanghái vinculado a Alice Huang y 46 noticias más</a></h3></article>
+<p class="botones"><a class="boton secundario" href="archivo.html">Ver el archivo completo</a></p>
+</main>
+<footer><div class="ancho">Línea de Comando · Javier Velazquez.
+Resúmenes y análisis generados con inteligencia artificial a partir de las fuentes citadas; las noticias pertenecen a sus medios.
+· <a href="feed.xml">RSS</a> · <a href="archivo.html">Archivo</a></div></footer>
+</body></html>

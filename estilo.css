@@ -1,0 +1,31 @@
+:root{color-scheme:dark;--fondo:#111827;--panel:#1f2937;--letra:#e5e7eb;--suave:#9ca3af;--marca:#ffd54a;--link:#60a5fa}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+.aviso{color:var(--marca);font-size:1rem}
+body{margin:0;background:var(--fondo);color:var(--letra);font-family:system-ui,sans-serif;line-height:1.6;font-size:1.05rem}
+.ancho{max-width:46rem;margin:auto;padding:0 1rem}
+a{color:var(--link)}
+header.sitio{border-bottom:1px solid #fff2;padding:.8rem 0}
+header.sitio .ancho{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+header.sitio img{width:40px;height:40px;border-radius:8px}
+header.sitio .marca{font-weight:800;font-size:1.3rem;color:var(--marca);text-decoration:none}
+header.sitio nav{margin-left:auto;display:flex;gap:1rem;font-size:.95rem}
+.lema{color:var(--suave);margin:.2rem 0 1rem}
+.panel{background:var(--panel);border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
+.panel h2{margin-top:0}
+audio{width:100%;margin:.5rem 0}
+.botones{display:flex;gap:.6rem;flex-wrap:wrap}
+.boton,button{display:inline-block;background:var(--marca);color:#111;border:0;border-radius:8px;padding:.5rem .9rem;
+  font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.boton.secundario{background:transparent;color:var(--marca);outline:1px solid var(--marca)}
+.fecha{color:var(--suave);font-size:.9rem}
+article.entrada{border-top:1px solid #fff2;padding:.8rem 0}
+article.entrada h3{margin:.2rem 0}
+ul.analisis{margin:.3rem 0;padding-left:1.2rem}
+h2.seccion{color:var(--marca);margin-top:2rem}
+.noticia h3{margin-bottom:.2rem}
+.fuente{color:var(--suave);font-size:.9rem}
+blockquote{margin:.8rem 0;padding:.6rem 1rem;border-left:4px solid var(--marca);background:var(--panel);border-radius:0 8px 8px 0}
+blockquote b{color:var(--marca)}
+.ingles{border-left:4px solid var(--link)}
+footer{color:var(--suave);font-size:.85rem;border-top:1px solid #fff2;margin-top:2rem;padding:1rem 0 3rem}

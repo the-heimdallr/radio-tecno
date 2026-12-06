@@ -1,0 +1,212 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Gates advierte IA como amenaza para bancos y hospitales",
+   "titulo_original": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+   "enlace": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+   "resumen": "Bill Gates, en la cumbre Future of AI del Financial Times, señaló que la inteligencia artificial puede ser usada para vulnerar sistemas críticos como los de bancos, hospitales y la red eléctrica, dado el alto nivel de complejidad del software que los sustenta. Según él, corregir esas vulnerabilidades requerirá alrededor de cinco años, incluso si se prioriza la tarea. Advierte que los modelos de IA de código abierto, sin monitorización, facilitan ataques y que la defensa será más lenta que el ataque, lo que aumentará la frecuencia de ciberincidentess en los próximos años.",
+   "analisis": "En Capa 8 vemos que la advertencia de Bill Gates nos obliga a repensar la arquitectura del software crítico. Técnicamente, la IA puede escanear millones de líneas de código y detectar vulnerabilidades que a los humanos les llevaría años descubrir. Eso significa que, si se vuelve una herramienta de ataque, la velocidad de explotación superará con creces la de cualquier parche que logremos lanzar. En el plano de seguridad, la exposición de modelos de pesos abiertos elimina la capa de monitoría que normalmente alerta sobre usos indebidos; el atacante podría modificar sistemas de bancos, hospitales o la red eléctrica sin que los equipos de defensa perciban la intrusión. Políticamente, la dependencia de infraestructura esencial de software complejo crea un punto de presión para los estados y las grandes corporaciones. Si la IA abre la puerta a ataques masivos, la soberanía digital se vuelve un activo vulnerable y los reguladores tendrán que decidir si restringen el acceso a modelos abiertos o si imponen normas de certificación para su uso. ¿Estamos preparados para invertir los próximos cinco años en una defensa que, según Gates, llegará demasiado tarde?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "OpenAI y Anthropic impulsan estándares post‑cuánticos",
+   "titulo_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "enlace": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "resumen": "OpenAI y Anthropic publicaron una declaración conjunta señalando vulnerabilidades en algunos algoritmos criptográficos empleados en la red. Ambas compañías recomiendan acelerar la adopción de los estándares post‑cuánticos propuestos por NIST, que no se ven afectados por esas debilidades. El llamado busca reforzar la seguridad de los sistemas antes de que la computación cuántica sea práctica.",
+   "analisis": "En Capa 8 vemos que OpenAI y Anthropic han puesto en la mesa una vulnerabilidad que afecta a algoritmos criptográficos todavía en uso en la web. Técnicamente, la debilidad se da en esquemas que no fueron diseñados para resistir ataques cuánticos; la señal es que los métodos clásicos pueden ser quebrados con técnicas de factorización y de logaritmos discretos mejoradas. Para los desarrolladores eso implica revisar librerías, actualizar dependencias y migrar a los algoritmos que el NIST ya está estandarizando, como los basados en retículos y códigos. Desde la seguridad, la exposición de esas fallas abre una ventana para actores con recursos computacionales avanzados, que podrían interceptar comunicaciones sensibles antes de que se implemente la transición. La presión política se vuelve evidente: gobiernos y reguladores deberán impulsar la adopción rápida de los estándares post‑cuánticos, mientras que las grandes plataformas de IA buscan posicionarse como líderes en la defensa de la infraestructura digital. La cuestión que nos queda es: ¿estamos preparados para una migración masiva a criptografía post‑cuántica sin crear nuevos puntos de falla en el proceso?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "OpenAI y Anthropic detectan fallas en criptografía de internet",
+   "titulo_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "resumen": "OpenAI y Anthropic anunciaron que, durante pruebas internas de modelos no publicados, identificaron debilidades estructurales en los algoritmos criptográficos que protegen la red. Según su comunicado, esas vulnerabilidades están arraigadas en la matemática de los sistemas actuales y fueron reportadas de inmediato al gobierno de EE. UU. Las compañías se reconocen como parte de los \"frontier SI companies\" citados por la NSA, que insta a acelerar la adopción de estándares de criptografía post-cuántica.",
+   "analisis": "En Capa 8 vemos que OpenAI y Anthropic han descubierto vulnerabilidades estructurales en los algoritmos que sostienen la criptografía de internet. Técnicamente, esas “weaknesses” provienen de la propia base matemática de los esquemas clásicos, como RSA y ECC, que resultan vulnerables frente a ataques cuánticos o a técnicas de análisis más avanzadas que los modelos de IA pueden generar. Para los desarrolladores, esto implica que los protocolos que hoy usamos para TLS, firmas digitales y claves de sesión pueden quedar obsoletos antes de lo previsto, obligando a migrar a estándares post‑cuánticos que aún están en fase de estandarización. Desde la perspectiva de seguridad, la revelación confirma que la superficie de ataque se amplía cuando la IA se vuelve capaz de explorar espacios matemáticos de forma autónoma. Los sistemas críticos –banca, infraestructura y comunicaciones gubernamentales– podrían quedar expuestos si no se adoptan rápidamente los nuevos algoritmos. La divulgación inmediata a EE. UU. muestra una coordinación con la autoridad, pero también plantea la cuestión de quién controla la información sobre esas brechas. Políticamente, la noticia refuerza la presión sobre los gobiernos para acelerar la transición a criptografía resistente al quantum, un proceso que ya está en la agenda de la NSA."
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "Google agrega instrucciones dinámicas al Gemini API",
+   "titulo_original": "Introducing mid-conversation instructions in the Gemini API",
+   "enlace": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "resumen": "Google anunció que la API de Gemini permite actualizar instrucciones del sistema y herramientas durante una conversación, sin perder el caché del prompt. Esta funcionalidad facilita adaptar el comportamiento del modelo en tiempo real según el contexto. Los desarrolladores podrán modificar parámetros operativos sin reiniciar la sesión, manteniendo la continuidad del diálogo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA acelera la corrección de errores cuánticos con IA",
+   "titulo_original": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "enlace": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "resumen": "En la GTC de Washington, Sam Stanwyck de NVIDIA anunció avances para reducir la brecha entre los procesadores cuánticos actuales y máquinas útiles. Presentó los sistemas Groq 3 LPX, diseñados para decodificar errores cuánticos en microsegundos, superando a FPGA en pruebas con códigos Gross y Surface. También destacó que la IA permite actualizar decodificadores por software y que GPUs como la Blackwell mejoran la velocidad de decodificación seis veces.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Developer",
+   "titulo": "NVIDIA NIM Tuning duplica el rendimiento de modelos abiertos",
+   "titulo_original": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "enlace": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "resumen": "NVIDIA presenta su herramienta NIM Tuning, que permite acelerar el procesamiento de modelos de código abierto hasta el doble. La solución optimiza la selección de checkpoints, precisión, motor de inferencia y ajustes de caché KV, tamaños de lote, gráficos CUDA y decodificación especulativa. Con ella, los equipos de inferencia reducen semanas de trabajo de afinación a una fase mucho más rápida, logrando cumplir metas de latencia y rendimiento en cada GPU.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "IA y rumores de ruptura del cifrado cuántico",
+   "titulo_original": "Cryptopocalypse (o toda la 💩 de las compañias de IA)",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/criptopocalipsis.html",
+   "resumen": "El artículo critica los rumores de que empresas de IA habrían roto el cifrado mediante computación cuántica. Recuerda que el algoritmo de Shor muestra que RSA sería vulnerable solo si existieran computadoras cuánticas capaces de factorizar números grandes, lo cual aún no ocurre. Señala que las máquinas cuánticas actuales apenas factorizan números menores a 15 y que la mayoría de los anuncios son exageraciones sin base práctica. Concluye que, aunque la investigación cuántica avanza, no hay evidencia de una amenaza inmediata al cifrado usado en internet.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Kaspersky",
+   "titulo": "Guía de Kaspersky para empleados ante ciberataques",
+   "titulo_original": "Guía sobre ciberataques: una lista de verificación para empleados",
+   "enlace": "https://www.kaspersky.es/blog/cyberattack-checklist-for-employees/32640/",
+   "resumen": "Kaspersky advierte que, pese a contar con SOC y herramientas avanzadas, la falta de preparación de empleados no técnicos sigue siendo la mayor vulnerabilidad. La guía muestra cómo la desinformación y la presión emocional pueden llevar a errores, como confirmar falsos inicios de sesión, y agravar un incidente. Se describen casos reales, incluido un ataque a un contratista de Uber que culminó en acceso a Slack y Google Workspace, y se subraya la necesidad de reportar incidentes sin temor.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Mixpanel sufre brecha de seguridad por vulnerabilidad externa",
+   "titulo_original": "Mixpanel discloses new security breach impacting customers",
+   "enlace": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "resumen": "Mixpanel informó que un incidente de seguridad ocurrió cuando atacantes aprovecharon una vulnerabilidad en un software de terceros para acceder sin autorización a sus sistemas. La empresa ha comunicado la situación a sus clientes, indicando que la brecha provino de componentes externos y no de su plataforma principal. No se detallan más datos sobre el alcance ni las medidas correctivas adoptadas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "OpenAI y Anthropic detectan vulnerabilidades criptográficas en IA",
+   "titulo_original": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "enlace": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "resumen": "OpenAI y Anthropic anunciaron que, durante pruebas de modelos de IA aún no publicados, identificaron debilidades criptográficas que afectan protocolos de internet. Las fallas están en la matemática subyacente y existían desde antes, según los investigadores. Este hallazgo coincide con la reciente alerta del gobierno de EE.UU. sobre riesgos en la seguridad de la red.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Dark Reading",
+   "titulo": "Cientos de miles de PLCs vulnerables por nuevas fallas en CODESYS",
+   "titulo_original": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "enlace": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "resumen": "CODESYS ha publicado 40 vulnerabilidades que afectan a millones de controladores lógicos programables. Los fallos pueden permitir la manipulación de equipos críticos de seguridad y la interrupción de procesos industriales. Los fabricantes advierten que la corrección no es trivial y que la exposición persiste mientras no se apliquen los parches. La situación genera preocupación en sectores que dependen de la automatización para operar de forma segura.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "CISA",
+   "titulo": "CISA incorpora tres vulnerabilidades explotadas al catálogo KEV",
+   "titulo_original": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "resumen": "CISA añadió tres nuevas vulnerabilidades con evidencia de explotación activa al catálogo Known Exploited Vulnerabilities. Son dos en Ping Identity PingIDM y una en Microsoft Azure API Management, todas con riesgo alto para entornos federales. El mandato operativo BOD 26‑04 obliga a las agencias federales a priorizar su corrección en activos expuestos y recomienda a otras organizaciones adoptar una gestión de vulnerabilidades basada en riesgo. CISA invita a reportar otras vulnerabilidades explotadas para su posible inclusión.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "NSA advierte ruptura en curvas ECC de 256 bits",
+   "titulo_original": "La NSA insta a una transición rápida a la criptografía poscuántica y anuncio de Google sobre P-256",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/la-nsa-insta-una-transicion-rapida-la.html",
+   "resumen": "La NSA emitió un comunicado instando a una transición inmediata a criptografía poscuántica tras recibir avisos de empresas de superinteligencia sobre vulnerabilidades en algoritmos de curva elíptica de 256 bits, como P‑256 y Ed25519. Señala que los adversarios ya están recolectando datos cifrados para descifrarlos cuando tengan capacidad cuántica. Recomienda registrar y revisar los algoritmos usados en sistemas críticos, priorizando la eliminación de curvas y grupos obsoletos. El mensaje indica que la debilidad no expone sistemas en operación, pero reduce la seguridad esperada de los parámetros actuales.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Anthropic y OpenAI detectan vulnerabilidades en la criptografía de Internet",
+   "titulo_original": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "enlace": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "resumen": "Investigadores de Anthropic y OpenAI anunciaron que han encontrado debilidades en los algoritmos criptográficos que protegen las comunicaciones en la red. Cada compañía descubrió de forma independiente estas fallas, lo que indica que los mecanismos actuales pueden no ser tan robustos como se creía. No se detallan los tipos de vulnerabilidades ni las posibles soluciones en el comunicado.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "FBI alerta sobre IA autónoma usada por hackers",
+   "titulo_original": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "enlace": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "resumen": "El FBI informó que grupos de hackers están empleando marcos de inteligencia artificial autónoma para atacar a gobiernos, fuerzas de seguridad y sectores críticos a nivel mundial. Estas herramientas automatizan etapas de la intrusión, desde la recolección de información hasta el robo de datos, aunque siguen bajo control humano. Las campañas se detectaron desde al menos octubre y apuntan a infraestructura esencial.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "El País",
+   "titulo": "EE UU solicita a IA pausar investigación criptográfica",
+   "titulo_original": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
+   "enlace": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
+   "resumen": "La NSA ha pedido a Anthropic y OpenAI que limiten sus trabajos en criptografía a equipos pequeños y aislados. La solicitud surge después de que ambas compañías compartieran sus últimos hallazgos con la agencia. La preocupación es que un avance inesperado pueda comprometer la seguridad de las comunicaciones cifradas del Gobierno. La petición se realizó hace varias semanas, según fuentes estadounidenses.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "OpenAI y Anthropic hallan fallas en criptografía actual",
+   "titulo_original": "OpenAI y Anthropic detectan vulnerabilidades en criptografía de internet y alertan",
+   "enlace": "https://www.infobae.com/tecno/2026/12/05/openai-y-anthropic-detectan-vulnerabilidades-en-criptografia-de-internet-y-alertan/",
+   "resumen": "OpenAI y Anthropic anunciaron que sus investigadores descubrieron vulnerabilidades en algunos sistemas criptográficos que protegen internet, sin que afecten los estándares postcuánticos del NIST ni representen un riesgo inmediato para el público. Informaron al gobierno de EE. UU. y colaboraron en la divulgación responsable. Ambas compañías respaldan la urgencia del gobierno de acelerar la transición a la criptografía postcuántica y afirman que sus propios sistemas críticos ya completaron esa migración, mientras limitan el acceso a los detalles de los hallazgos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "EFF",
+   "titulo": "Congreso votará ley que amenaza cifrado en mensajería",
+   "titulo_original": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
+   "enlace": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "resumen": "El Congreso evaluará la inclusión del STOP CSAM Act en la versión del NDAA, un proyecto que permitiría demandas privadas contra plataformas que supuestamente faciliten la explotación infantil, incluso sin conocer el contenido. La norma podría obligar a servicios de mensajería cifrada a debilitar o abandonar el cifrado para evitar litigios. El proyecto contempla una defensa basada en la imposibilidad tecnológica, pero esta resultaría insuficiente para evitar procesos judiciales y costos asociados.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Rest of World",
+   "titulo": "Venta de Character.AI plantea dudas sobre privacidad",
+   "titulo_original": "If Character.AI is sold, who protects the private chats of its global users?",
+   "enlace": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "resumen": "La plataforma de chatbots Companion, Character.AI, busca vender su aplicación y negocio, incluyendo una gran cantidad de datos de usuarios, por 32 millones de dólares en efectivo y otras consideraciones. La operación plantea interrogantes sobre quién será responsable de proteger los chats privados de sus usuarios a nivel global. Hasta el momento no se ha detallado qué medidas de seguridad o garantías se mantendrán tras la venta.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "Meta acusada de no frenar anuncios fraudulentos en EU",
+   "titulo_original": "La Comisión Europea acusa a Meta de publicar \"millones de anuncios engañosos\" en Facebook e Instagram",
+   "enlace": "https://www.eldiario.es/tecnologia/comision-europea-acusa-meta-publicar-millones-anuncios-enganosos-facebook-e-instagram_1_13712134.html",
+   "resumen": "La Comisión Europea sostiene que Meta permitió la difusión de millones de anuncios engañosos en Facebook e Instagram, vulnerando la Ley de Servicios Digitales. Según la investigación, la empresa no evaluó adecuadamente el riesgo ni adoptó medidas para detectar cuentas falsas que publican estos anuncios, muchos con contenido generado por IA que imita a personajes públicos. Los usuarios que hacen clic son redirigidos a sitios que intentan obtener sus datos de pago. Si se confirman los hallazgos, la multa podría alcanzar el 6 % de la facturación global de Meta.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "OpenAI dispara su gasto y revisa valoración",
+   "titulo_original": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+   "enlace": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+   "resumen": "OpenAI está proyectando gastar 45.000 millones de dólares en 2026, un 80 % más de lo previsto, impulsado por inversiones en cómputo, centros de datos y talento para competir con Anthropic. La empresa espera que sus ingresos se tripliquen el próximo año, alcanzando 105.000 millones, y defiende su modelo como una apuesta de crecimiento a largo plazo con altos costos iniciales. Su ronda de financiación actual ha visto bajar la valoración objetivo de 1,4 a 1,25 billones, mientras la salida a bolsa de Anthropic ha presionado su posición en el mercado.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Mercado Libre bloquea IA para compras en su sitio",
+   "titulo_original": "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comprar por los usuarios",
+   "enlace": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
+   "resumen": "Mercado Libre añadió restricciones en su archivo robots.txt para impedir que asistentes de IA como ChatGPT, Claude y Perplexity accedan a sus páginas y realicen búsquedas, comparaciones o compras en nombre de los usuarios. La medida busca evitar que estos agentes ordenen productos fuera de la lógica de la plataforma y reduzcan la información que la empresa recoge sobre los compradores. La compañía indica que desarrollará su propia tecnología de agentes internos y no ofrecerá su inventario a plataformas externas. Amazon también ha limitado el acceso de varios agentes de compra a su sitio.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "The Verge",
+  "titulo": "AI firms find flaws in internet security",
+  "resumen": "Two leading AI companies say they discovered weaknesses in the math that protects online data. The problems are built into current encryption methods. They told the government right away. They also said they are part of a group that the security agency wants to help move to new, quantum‑resistant encryption.",
+  "enlace": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "titulo_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b"
+ ]
+}

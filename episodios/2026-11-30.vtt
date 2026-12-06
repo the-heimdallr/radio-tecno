@@ -1,0 +1,1135 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:08.037
+Hola. Esto es Radio Tecno, lunes 30 de noviembre. Hoy hay 22 noticias en español y 28 en
+
+00:00:08.037 --> 00:00:09.552
+inglés.
+
+00:00:09.652 --> 00:00:12.672
+Primero, las noticias en español.
+
+00:00:12.772 --> 00:00:15.216
+Inteligencia artificial.
+
+00:00:15.316 --> 00:00:19.478
+De Xataka: Las ambiciones de Amazon con sus chips de IA la ponen rumbo
+
+00:00:19.478 --> 00:00:21.696
+a competir con Nvidia.
+
+00:00:21.796 --> 00:00:25.783
+Si hay una compañía que ha sabido aprovechar el auge de la inteligencia artificial
+
+00:00:25.783 --> 00:00:31.971
+generativa, esa es Nvidia. La firma de Jensen Huang llegó a alcanzar una capitalización
+
+00:00:31.971 --> 00:00:36.133
+bursátil de cinco billones de dólares y ha consolidado su liderazgo en el mercado
+
+00:00:36.133 --> 00:00:40.796
+de los aceleradores que permiten entrenar y ejecutar modelos de IA, respaldada por un
+
+00:00:40.796 --> 00:00:45.683
+ecosistema de software que lleva años construyendo. Pero el escenario en el que se
+
+00:00:45.683 --> 00:00:51.308
+mueve es cada vez más complejo. A las turbulencias en su dirección, las restricciones
+
+00:00:51.308 --> 00:00:56.483
+comerciales y el avance de los fabricantes chinos se suma un desafío especialmente interesante:
+
+00:00:56.483 --> 00:01:00.696
+algunos de sus mayores clientes también quieren competir con ella.
+
+00:01:00.796 --> 00:01:06.058
+De Xataka: Obsidian no quería meter una IA nativa en su app de notas.
+
+00:01:06.058 --> 00:01:11.184
+En su lugar, ahora deja conectar agentes para que cada usuario decida.
+
+00:01:11.284 --> 00:01:15.109
+Empiezas guardando notas en una app de ese estilo y al final terminas en
+
+00:01:15.109 --> 00:01:22.359
+un Notion, con múltiples documentos, índices y hasta bases de datos. Más versátil, sí,
+
+00:01:22.359 --> 00:01:27.171
+pero también más complejo. Por eso la conexión con los agentes es el paso
+
+00:01:27.171 --> 00:01:31.359
+siguiente para las aplicaciones de este tipo: puede simplificar la gestión de lo que
+
+00:01:31.359 --> 00:01:38.859
+se llama un segundo cerebro. Obsidian acaba de darlo. Puerta abierta a los agentes.
+
+00:01:38.859 --> 00:01:43.384
+Notion y Obsidian, dos de los representantes más populares de las apps de notas
+
+00:01:43.384 --> 00:01:47.496
+vitaminadas, ya hace tiempo que se conectan con la IA.
+
+00:01:47.596 --> 00:01:52.108
+De Xataka: Varios de los criptógrafos más destacados del mundo crean un comité de
+
+00:01:52.108 --> 00:01:56.976
+crisis para estar preparados ante un posible avance de IA contra RSA.
+
+00:01:57.076 --> 00:02:02.463
+Veintiuno de los principales criptógrafos del mundo han formado el Cryptography Incident Review Group (
+
+00:02:02.463 --> 00:02:08.113
+CIRG, por sus siglas). El objetivo de este grupo independiente es evaluar y coordinar
+
+00:02:08.113 --> 00:02:13.863
+la respuesta ante un posible avance en criptoanálisis impulsado o facilitado por la IA.
+
+00:02:13.863 --> 00:02:20.188
+De confirmarse, podría tener consecuencias importantes para la seguridad digital. El grupo se ha
+
+00:02:20.188 --> 00:02:25.063
+creado en un contexto de mucho rumor y especulación: diversas publicaciones y voces del
+
+00:02:25.063 --> 00:02:29.038
+sector han sugerido que un laboratorio de IA podría haber logrado un avance sin
+
+00:02:29.038 --> 00:02:34.926
+hacerlo público que afectaría a sistemas criptográficos empleados en banca, mensajería y, en algunos
+
+00:02:34.926 --> 00:02:39.240
+casos, infraestructura relacionada con criptomonedas.
+
+00:02:39.340 --> 00:02:44.840
+De WWWhat's new: Corregir textos con IA sin que te reescriba: qué hacen LanguageTool,
+
+00:02:44.840 --> 00:02:49.896
+Word, Gemini en Docs, ChatGPT y Claude con tu español.
+
+00:02:49.996 --> 00:02:54.933
+Para cazar faltas de ortografía y concordancias, un corrector clásico como el de Word,
+
+00:02:54.933 --> 00:02:59.483
+Google Docs o LanguageTool sigue siendo lo más seguro, porque señala el error y
+
+00:02:59.483 --> 00:03:06.258
+te deja decidir. Los chatbots como ChatGPT, Gemini o Claude detectan más cosas, sobre
+
+00:03:06.258 --> 00:03:11.083
+todo de estilo, pero tienen un vicio: si no les pones límites, devuelven un
+
+00:03:11.083 --> 00:03:15.108
+texto «mejorado» que ya no suena a ti y que puede haber cambiado un
+
+00:03:15.108 --> 00:03:20.083
+término técnico por un sinónimo que no significa lo mismo. La clave está en
+
+00:03:20.083 --> 00:03:26.958
+cómo se lo pides. Hay además un cambio reciente que conviene conocer. LanguageTool, el
+
+00:03:26.958 --> 00:03:31.633
+corrector de referencia para muchos usuarios en español, ha dejado de ofrecer gratis su
+
+00:03:31.633 --> 00:03:34.080
+extensión para el navegador.
+
+00:03:34.180 --> 00:03:39.680
+De WWWhat's new: Skimming en cajeros y datáfonos: cómo detectar un lector manipulado y
+
+00:03:39.680 --> 00:03:42.264
+qué hacer si te clonan la tarjeta.
+
+00:03:42.364 --> 00:03:46.089
+El skimming consiste en copiar los datos de tu tarjeta con un aparato pegado
+
+00:03:46.089 --> 00:03:49.514
+al cajero o al datáfono y grabar tu PIN con una cámara o un
+
+00:03:49.514 --> 00:03:55.039
+teclado falso. Se detecta con tres gestos que recomienda el Banco de España: tirar
+
+00:03:55.039 --> 00:04:00.326
+de la ranura, presionar el teclado y buscar cámaras en los laterales. Y si
+
+00:04:00.326 --> 00:04:04.151
+aun así te la clonan, la ley española obliga al banco a devolverte el
+
+00:04:04.151 --> 00:04:09.714
+dinero en un plazo muy corto, salvo en casos concretos. El chip ha convertido
+
+00:04:09.714 --> 00:04:13.839
+esta técnica en un negocio mucho peor, pero no la ha hecho desaparecer, y
+
+00:04:13.839 --> 00:04:17.276
+la parte que más se descuida es la que el chip no protege: el
+
+00:04:17.276 --> 00:04:19.560
+PIN que tecleas a la vista.
+
+00:04:19.660 --> 00:04:24.447
+De WWWhat's new: Planes de streaming con anuncios en España: cuánto ahorras de verdad
+
+00:04:24.447 --> 00:04:29.022
+en Netflix, Disney+, HBO Max y Prime Video, y qué pierdes por el
+
+00:04:29.022 --> 00:04:30.432
+camino.
+
+00:04:30.532 --> 00:04:34.244
+Pasarte al plan con anuncios te ahorra entre 3 y 6 euros al mes por
+
+00:04:34.244 --> 00:04:39.144
+plataforma, según los precios publicados en las webs oficiales en España a 28 de
+
+00:04:39.144 --> 00:04:47.582
+noviembre de 2026. Con tres servicios a la vez, la diferencia ronda los 168 euros al año.
+
+00:04:47.582 --> 00:04:52.282
+A cambio, renuncias a las descargas en Disney+ y HBO Max, a algún
+
+00:04:52.282 --> 00:04:58.082
+título del catálogo en Netflix y, como con el plan estándar, al 4K. Si
+
+00:04:58.082 --> 00:05:03.169
+ves poco y casi siempre en la tele del salón, compensa. Si viajas o
+
+00:05:03.169 --> 00:05:09.482
+tienes una tele 4K, las cuentas cambian. Conviene aclarar una cosa antes de empezar:
+
+00:05:09.482 --> 00:05:12.672
+los precios de abajo son los precios de tarifa.
+
+00:05:12.772 --> 00:05:15.792
+Google, Microsoft y NVIDIA.
+
+00:05:15.892 --> 00:05:19.704
+De Xataka: Google ha pasado de ir por detrás a llevar la delantera en
+
+00:05:19.704 --> 00:05:24.600
+los modelos IA por un motivo: la "automejora" recursiva.
+
+00:05:24.700 --> 00:05:29.775
+Los nuevos modelos de Google han dado un enorme salto en capacidades. Es lo
+
+00:05:29.775 --> 00:05:34.975
+habitual, cada empresa va mejorando lo que ya tenía. La diferencia es que la
+
+00:05:34.975 --> 00:05:40.837
+crítica es unánime: Gemini 4 Neon y compañía son realmente buenos, yo mismo he pasado
+
+00:05:40.837 --> 00:05:46.662
+a utilizarlos en Antigravity. Con los resultados sobre la mesa, el Financial Times le
+
+00:05:46.662 --> 00:05:51.687
+ha preguntado al nuevo responsable de DeepMind, Koray Kavukcuoglu, cuál es el secreto detrás
+
+00:05:51.687 --> 00:05:56.184
+de la evolución. Gemini 4 se automejora.
+
+00:05:56.284 --> 00:06:01.471
+De Xataka: Google le bloqueó la cuenta a un usuario por un falso positivo.
+
+00:06:01.471 --> 00:06:05.832
+La moraleja es que dependemos mucho de iniciar sesión con Google.
+
+00:06:05.932 --> 00:06:09.744
+Este fin de semana se hizo viral en redes una publicación de un usuario
+
+00:06:09.744 --> 00:06:13.457
+en la que afirmaba que Google le había prohibido el acceso permanentemente a su
+
+00:06:13.457 --> 00:06:19.982
+cuenta. Los indicios apuntaban a un “uso indebido” de Antigravity, la herramienta de desarrollo
+
+00:06:19.982 --> 00:06:25.194
+con IA de Google. Eso suscitaba a pensar que la compañía podía inhabilitarnos la
+
+00:06:25.194 --> 00:06:31.007
+cuenta dependiendo de cómo usábamos su IA. Sin embargo, todo terminó por aclararse y
+
+00:06:31.007 --> 00:06:35.807
+la compañía lanzó una solución rápida. Lo que sí queda en evidencia es que
+
+00:06:35.807 --> 00:06:40.257
+Google te puede inhabilitar la cuenta de un plumazo y, para muchos, eso supone
+
+00:06:40.257 --> 00:06:45.807
+la pérdida de acceso a muchos servicios vinculados. Bajo estas líneas te contamos todo
+
+00:06:45.807 --> 00:06:49.176
+lo sucedido. Qué ha pasado.
+
+00:06:49.276 --> 00:06:55.663
+De Xataka: Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar
+
+00:06:55.663 --> 00:06:59.544
+sus propias alternativas con una gran apuesta por la IA.
+
+00:06:59.644 --> 00:07:04.419
+En 2006, Google se propuso competir en un terreno en el que Microsoft llevaba
+
+00:07:04.419 --> 00:07:10.031
+mucho tiempo marcando el ritmo: el de la ofimática. Recuerdo que aquella propuesta de
+
+00:07:10.031 --> 00:07:15.194
+trabajar con documentos desde el navegador, sin instalar nada en el ordenador, despertó tanto
+
+00:07:15.194 --> 00:07:20.981
+mi curiosidad como mis dudas. Hoy resulta difícil imaginar el panorama de las aplicaciones
+
+00:07:20.981 --> 00:07:27.256
+de productividad sin Google, aunque Microsoft Office sigue conservando un peso enorme. Hemos visto
+
+00:07:27.256 --> 00:07:30.906
+cómo la llegada de la nube cambió nuestra forma de trabajar con documentos y
+
+00:07:30.906 --> 00:07:35.856
+ahora hay otro gigante que quiere aprovechar una nueva transformación tecnológica.
+
+00:07:35.956 --> 00:07:37.728
+Linux.
+
+00:07:37.828 --> 00:07:43.128
+De MuyLinux: La comunicación responsable en la era del “Vulnpocalypse”.
+
+00:07:43.228 --> 00:07:47.415
+Las nuevas herramientas pueden detectar posibles fallos más rápido de lo que los equipos
+
+00:07:47.415 --> 00:07:53.240
+pueden evaluarlos y corregirlos. Cuando se descubre un fallo grave, el principal reto es
+
+00:07:53.240 --> 00:07:59.390
+garantizar que los responsables del mantenimiento, los distribuidores y los operadores reciban información clara
+
+00:07:59.390 --> 00:08:04.865
+y dispongan del tiempo necesario para proteger a sus usuarios. Aunque la investigación con
+
+00:08:04.865 --> 00:08:09.415
+IA permite detectar posibles vulnerabilidades a un ritmo que abruma a los equipos humanos
+
+00:08:09.415 --> 00:08:13.528
+de defensa y da ventaja a los atacantes, descubrir los fallos es solo el
+
+00:08:13.528 --> 00:08:19.290
+primer paso. Venimos advirtiendo de este Vulnpocalypse desde el lanzamiento de Mythos Preview en
+
+00:08:19.290 --> 00:08:21.912
+abril de 2026.
+
+00:08:22.012 --> 00:08:25.704
+De Ubunlog: Qué es el protocolo MCP.
+
+00:08:25.804 --> 00:08:29.929
+En los artículos anteriores e stuvimos describiendo a los componentes del ecosistema de la
+
+00:08:29.929 --> 00:08:35.591
+Inteligencia Artificial. A cuatro años de la presentación oficial de ChatGPT hoy or hoy
+
+00:08:35.591 --> 00:08:41.991
+las diferentes plaaformas pasaron de contes tar preguntas a convertirse en verdaderos asistentes digitales.
+
+00:08:41.991 --> 00:08:47.160
+En este artículo explicamos el rol que cumple el protocolo MCP para ello.
+
+00:08:47.260 --> 00:08:49.296
+Más tecnología.
+
+00:08:49.396 --> 00:08:54.208
+De Hipertextual: Microsoft por fin se deshace de una de las aplicaciones de Windows
+
+00:08:54.208 --> 00:08:56.112
+más arcaicas.
+
+00:08:56.212 --> 00:09:00.674
+Si llevas el tiempo suficiente cerca de un PC, sabes que incluye un sinfín
+
+00:09:00.674 --> 00:09:06.174
+de funciones que nunca usaste y que no piensas utilizar. Algunas de estas características
+
+00:09:06.174 --> 00:09:10.587
+llevan décadas enterradas en el software por motivos que no quedan del todo claro,
+
+00:09:10.587 --> 00:09:13.412
+a la espera de una decisión que las saque del olvido o que las
+
+00:09:13.412 --> 00:09:18.562
+mate de forma definitiva. La segunda opción es la que Microsoft ha elegido para
+
+00:09:18.562 --> 00:09:23.999
+una de las herramientas más arcaicas de Windows: el cliente Telnet. Si no tienes
+
+00:09:23.999 --> 00:09:28.608
+idea de qué es el cliente Telnet de Windows, no estás solo.
+
+00:09:28.708 --> 00:09:33.708
+De Infobae: Crean un modelo de IA que analiza sismos, suelo y estructuras para
+
+00:09:33.708 --> 00:09:36.192
+evaluar riesgos edilicios.
+
+00:09:36.292 --> 00:09:40.579
+Cuando un edificio tiembla durante un sismo, su respuesta no depende solo de la
+
+00:09:40.579 --> 00:09:45.542
+fuerza con que se mueve el suelo. El terreno bajo los cimientos, el modo
+
+00:09:45.542 --> 00:09:49.454
+en que la estructura oscila y la resistencia de cada columna forman una cadena
+
+00:09:49.454 --> 00:09:53.692
+de factores que los ingenieros suelen evaluar por separado, sin un marco que los
+
+00:09:53.692 --> 00:09:58.804
+conecte. Un equipo de la Universidad de East London propuso un sistema asistido por
+
+00:09:58.804 --> 00:10:05.054
+inteligencia artificial que integra cuatro evaluaciones en una misma secuencia. La pregunta que motivó
+
+00:10:05.054 --> 00:10:10.654
+el trabajo era concreta: ¿es posible unir el análisis del suelo, el movimiento sísmico,
+
+00:10:10.654 --> 00:10:14.784
+la simulación del edificio y la verificación de sus columnas?
+
+00:10:14.884 --> 00:10:20.046
+De Infobae: Nvidia enfrenta nuevas dudas por el posible desvío de chips restringidos hacia
+
+00:10:20.046 --> 00:10:21.360
+China.
+
+00:10:21.460 --> 00:10:25.960
+después de que Gigabyte rastreara hasta un cliente de Malasia un servidor de inteligencia
+
+00:10:25.960 --> 00:10:32.997
+artificial localizado en Shanghái. El equipo contenía procesadores Blackwell, sujetos a controles de exportación
+
+00:10:32.997 --> 00:10:38.010
+de Estados Unidos, según la información difundida por Bloomberg y las declaraciones posteriores de
+
+00:10:38.010 --> 00:10:43.735
+la empresa taiwanesa. Los chips de Nvidia son utilizados para entrenar modelos de inteligencia
+
+00:10:43.735 --> 00:10:48.260
+artificial y operar centros de datos, por lo que Washington busca impedir que hardware
+
+00:10:48.260 --> 00:10:54.122
+restringido llegue a usuarios no autorizados en China, incluso mediante intermediarios ubicados en terceros
+
+00:10:54.122 --> 00:10:55.680
+países.
+
+00:10:55.780 --> 00:11:01.842
+De Infobae: Las carreras que debes estudiar en 2027, según Jensen Huang, CEO de
+
+00:11:01.842 --> 00:11:03.360
+Nvidia.
+
+00:11:03.460 --> 00:11:09.085
+Con 2027 a las puertas, la decisión sobre qué carrera universitaria estudiar se cruza con
+
+00:11:09.085 --> 00:11:16.697
+una pregunta concreta: qué perfiles necesitarán las empresas. Jensen Huang, CEO de Nvidia, asegura
+
+00:11:16.697 --> 00:11:21.110
+que los oficios o profesiones vinculadas a la construcción y el mantenimiento de centros
+
+00:11:21.110 --> 00:11:26.435
+de datos tendrán una gran demanda por la expansión de la inteligencia artificial (IA).
+
+00:11:26.435 --> 00:11:31.160
+El diagnóstico de Huang altera una pauta extendida durante décadas, que ubicó a la
+
+00:11:31.160 --> 00:11:36.460
+programación como una de las rutas más seguras hacia el empleo tecnológico. Huang no
+
+00:11:36.460 --> 00:11:39.912
+descarta el valor de la programación de software.
+
+00:11:40.012 --> 00:11:45.762
+De MuyComputer: Apple Music Replay 2026: del resumen del año a toda tu historia
+
+00:11:45.762 --> 00:11:47.280
+musical.
+
+00:11:47.380 --> 00:11:51.455
+Hay canciones que nos recuerdan un verano, un viaje o una etapa que creíamos
+
+00:11:51.455 --> 00:11:57.442
+olvidada. Los resúmenes musicales de fin de año permiten recuperar parte de esa memoria,
+
+00:11:57.442 --> 00:12:02.642
+pero ¿qué pasaría si pudiéramos mirar mucho más atrás? Esa es la principal novedad
+
+00:12:02.642 --> 00:12:09.067
+de Apple Music Replay 2026, que ya está disponible para los suscriptores del servicio.
+
+00:12:09.067 --> 00:12:13.992
+Además de renovar el tradicional repaso a los últimos doce meses, Apple estrena Replay
+
+00:12:13.992 --> 00:12:18.755
+All Time, un panel que reúne las estadísticas de escucha acumuladas desde que comenzamos
+
+00:12:18.755 --> 00:12:23.680
+a utilizar Apple Music. La propuesta amplía el alcance de una función que hasta
+
+00:12:23.680 --> 00:12:29.292
+ahora se centraba, sobre todo, en descubrir qué artistas y canciones habían acompañado cada
+
+00:12:29.292 --> 00:12:30.576
+año.
+
+00:12:30.676 --> 00:12:36.744
+De MuyComputer: Anthropic pisa el freno: retrasa el entrenamiento de su próxima IA.
+
+00:12:36.844 --> 00:12:41.881
+En una industria donde cada semana cuenta, Anthropic ha decidido retrasar su próximo gran
+
+00:12:41.881 --> 00:12:47.881
+avance. La compañía responsable de Claude ha aplazado al menos seis semanas, de noviembre
+
+00:12:47.881 --> 00:12:54.544
+a enero de 2027, el inicio del preentrenamiento de su siguiente modelo de frontera. Según su
+
+00:12:54.544 --> 00:13:00.531
+consejero delegado, Dario Amodei, pretende reforzar las garantías de seguridad antes de desarrollar una
+
+00:13:00.531 --> 00:13:05.456
+IA más capaz. Está mejorando la protección de los parámetros de sus modelos y
+
+00:13:05.456 --> 00:13:11.119
+los procedimientos para mantener su comportamiento bajo control. También ha trasladado a decenas de
+
+00:13:11.119 --> 00:13:15.219
+especialistas a equipos de seguridad y está reasignando a más de un centenar de
+
+00:13:15.219 --> 00:13:16.872
+empleados.
+
+00:13:16.972 --> 00:13:23.112
+De MuyComputer: Star Wars: Starfighter despega: así es su primer tráiler.
+
+00:13:23.212 --> 00:13:26.287
+Después de años en los que buena parte de Star Wars ha mirado hacia
+
+00:13:26.287 --> 00:13:31.549
+sus héroes y conflictos más conocidos, Lucasfilm parece decidida a explorar otros rincones de
+
+00:13:31.549 --> 00:13:37.799
+su galaxia. Y el primer tráiler de Star Wars: Starfighter invita a acompañarla: la
+
+00:13:37.799 --> 00:13:42.524
+nueva película dirigida por Shawn Levy y protagonizada por Ryan Gosling promete una aventura
+
+00:13:42.524 --> 00:13:48.337
+independiente, con personajes originales, batallas espaciales y ese sentido del humor que siempre ha
+
+00:13:48.337 --> 00:13:54.224
+formado parte de la saga. El adelanto, publicado este 30 de noviembre, pone por
+
+00:13:54.224 --> 00:13:59.387
+fin imágenes a un proyecto que llegará a los cines el 28 de mayo de 2027,
+
+00:13:59.387 --> 00:14:04.080
+coincidiendo con las celebraciones del cincuenta aniversario de Star Wars.
+
+00:14:04.180 --> 00:14:08.880
+De Wired en español: Jorge Volpi: "Los usuarios de IA se dividen entre los
+
+00:14:08.880 --> 00:14:12.960
+que la usan para pensar mejor y los que la usan para no pensar”.
+
+00:14:13.060 --> 00:14:17.722
+El escritor e intelectual mexicano habla con WIRED en Español sobre su nueva novela,
+
+00:14:17.722 --> 00:14:23.872
+La República, publicada en Alfaguara, en la que se ayudó de chatbots para construirla.
+
+00:14:23.872 --> 00:14:27.985
+Es una conversación sobre el arte, la democracia y el futuro de la humanidad
+
+00:14:27.985 --> 00:14:32.322
+en tiempos de algoritmos, vigilancia estatal y el creciente poder de los dueños de
+
+00:14:32.322 --> 00:14:34.608
+la inteligencia artificial.
+
+00:14:34.708 --> 00:14:39.195
+De Wired en español: Por fin llega un chatbot con mensajes cifrados de extremo
+
+00:14:39.195 --> 00:14:41.856
+a extremo... más o menos.
+
+00:14:41.956 --> 00:14:47.931
+Bel-0, el primer modelo de lenguaje a gran escala ofrece el denominado “cifrado totalmente
+
+00:14:47.931 --> 00:14:55.668
+homomórfico”. Es ridículamente lento y tiene capacidades limitadas. Pero también podría representar un nuevo
+
+00:14:55.668 --> 00:14:59.856
+camino a seguir para las herramientas de IA totalmente privadas.
+
+00:14:59.956 --> 00:15:04.081
+De Xataka: La revista Nature recoge una inquietud que va más allá de las
+
+00:15:04.081 --> 00:15:08.976
+matemáticas: la IA podría tener la llave del candado de Internet.
+
+00:15:09.076 --> 00:15:12.263
+Cada vez que entras en la web de tu banco o envías un mensaje
+
+00:15:12.263 --> 00:15:18.288
+privado, confías en unas matemáticas que impiden a otros leerlo. Esa protección se basa
+
+00:15:18.288 --> 00:15:22.326
+en un cifrado que lleva décadas funcionando sin que la mayoría tengamos que pensar
+
+00:15:22.326 --> 00:15:28.326
+en él. Ahora Nature, una de las revistas científicas más importantes del mundo, se
+
+00:15:28.326 --> 00:15:31.851
+pregunta si la IA está a punto de tirar por tierra esa protección tras
+
+00:15:31.851 --> 00:15:37.163
+las investigaciones presentadas, con horas de diferencia, por OpenAI y Anthropic en las que
+
+00:15:37.163 --> 00:15:42.276
+se planteaban nuevas vías de investigación para uno de los Siete problemas del milenio.
+
+00:15:42.276 --> 00:15:44.232
+Qué cuenta Nature.
+
+00:15:44.332 --> 00:15:49.719
+De Xataka: Christopher Nolan reconoce que es imposible parodiar la IA:"No puedes ir
+
+00:15:49.719 --> 00:15:51.888
+por delante de la locura".
+
+00:15:51.988 --> 00:15:58.338
+Christopher Nolan ha visto 'Digger' dos veces. La primera salió pensando en la catástrofe
+
+00:15:58.338 --> 00:16:04.238
+climática. La segunda, en un documento registrado en la SEC (la Comisión de Bolsa
+
+00:16:04.238 --> 00:16:08.563
+y Valores estadounidense) en el que Anthropic avisa a sus futuros accionistas de que
+
+00:16:08.563 --> 00:16:15.738
+su producto podría suponer un riesgo existencial para la humanidad. Nolan loves 'Digger'. Nolan
+
+00:16:15.738 --> 00:16:19.650
+lo contó en un coloquio con Alejandro G. Iñárritu en un evento del Sindicato
+
+00:16:19.650 --> 00:16:25.313
+de Directores de Estados Unidos (DGA), que él mismo preside. Cuando vio por primera
+
+00:16:25.313 --> 00:16:29.250
+vez la película le impresionó todo el tiempo que la película dedica al cambio
+
+00:16:29.250 --> 00:16:34.968
+climático. La segunda se descubrió "pensando más en la IA".
+
+00:16:35.068 --> 00:16:39.096
+Ahora, las noticias en inglés, para practicar.
+
+00:16:39.201 --> 00:16:42.168
+And now, the news in English.
+
+00:16:42.273 --> 00:16:44.904
+Artificial intelligence.
+
+00:16:45.009 --> 00:16:49.995
+From The Verge: The College Board says SAT test taker data was breached with
+
+00:16:49.995 --> 00:16:52.032
+help from AI.
+
+00:16:52.137 --> 00:16:56.443
+The College Board says it suffered a data breach that exposed the names and
+
+00:16:56.443 --> 00:17:02.540
+email addresses belonging to students and professionals connected to its SAT and Advanced Placement
+
+00:17:02.540 --> 00:17:09.309
+tests, as reported earlier by NPR. In a blog post, the College Board says
+
+00:17:09.309 --> 00:17:14.698
+the attacker may have used "sophisticated AI tools" to access systems used to create
+
+00:17:14.698 --> 00:17:20.740
+accounts and apply for financial aid. "We have no evidence of improper access to
+
+00:17:20.740 --> 00:17:25.990
+our repository of test scores and content," the College Board says, adding that the
+
+00:17:25.990 --> 00:17:32.823
+attacker may have submitted password reset requests "in some cases." The College Board tells
+
+00:17:32.823 --> 00:17:38.379
+NPR that the incident "has the markings of being facil … Read the full story
+
+00:17:38.379 --> 00:17:40.128
+at The Verge.
+
+00:17:40.233 --> 00:17:46.560
+From The Verge: OpenAI countersues Apple for allegedly stealing trade secrets.
+
+00:17:46.665 --> 00:17:52.235
+Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now
+
+00:17:52.235 --> 00:18:00.171
+OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.
+
+00:18:00.171 --> 00:18:06.601
+In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple
+
+00:18:06.601 --> 00:18:13.935
+of hindering competition, undermining supplier relationships with "threats and coercion," and using unfair staffing
+
+00:18:13.935 --> 00:18:20.893
+policies to prevent employees from jumping ship. In July Apple alleged that former engineers
+
+00:18:20.893 --> 00:18:26.823
+who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI
+
+00:18:26.823 --> 00:18:34.226
+hardware device. The two companies have traded blows over the accusations ever … Read the
+
+00:18:34.226 --> 00:18:36.672
+full story at The Verge.
+
+00:18:36.777 --> 00:18:42.833
+From The Verge: Apple’s improving Siri AI responses through licensing deals with several news
+
+00:18:42.833 --> 00:18:44.664
+publishers.
+
+00:18:44.769 --> 00:18:52.394
+Following companies like Meta, Anthropic, and OpenAI, today Apple also announced "commercial partnerships" with
+
+00:18:52.394 --> 00:18:57.630
+several news publishers with the goal of expanding Siri AI's ability to respond with "
+
+00:18:57.630 --> 00:19:04.955
+accurate, up-to-date information from the web." Through these new agreements, Siri AI responses can
+
+00:19:04.955 --> 00:19:10.552
+include "past and real-time reporting" licensed from news publications around the world that include
+
+00:19:10.552 --> 00:19:19.108
+the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast,
+
+00:19:19.108 --> 00:19:25.358
+The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The
+
+00:19:25.358 --> 00:19:31.969
+partnerships also include local publications such as The Arizona Rep … Read the full story
+
+00:19:31.969 --> 00:19:33.720
+at The Verge.
+
+00:19:33.825 --> 00:19:38.575
+From The Verge: Anthropic’s CEO is still calling for someone to put the brakes
+
+00:19:38.575 --> 00:19:40.344
+on AI.
+
+00:19:40.449 --> 00:19:46.644
+Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development,
+
+00:19:46.644 --> 00:19:52.302
+even as the company continues to release new frontier models at a steady pace.
+
+00:19:52.302 --> 00:19:58.357
+In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier
+
+00:19:58.357 --> 00:20:05.260
+AI, which includes a "speed limit" on using AI to develop next-gen models. Amodei
+
+00:20:05.260 --> 00:20:10.719
+says the speed limit would help prevent something called recursive self-improvement, or when an
+
+00:20:10.719 --> 00:20:17.010
+AI model autonomously creates another generation of models "all without any human intervention and
+
+00:20:17.010 --> 00:20:24.094
+understanding." Though Amodei says AI isn't capable of this yet, he proposes forcing AI
+
+00:20:24.094 --> 00:20:30.600
+companies to wait 60 to 90 days … Read the full story at The Verge.
+
+00:20:30.705 --> 00:20:35.913
+From The Verge: Now Jensen Huang says Nvidia will get tough on AI export
+
+00:20:35.913 --> 00:20:37.608
+controls.
+
+00:20:37.713 --> 00:20:43.671
+Nvidia CEO Jensen Huang has announced plans for the company to "enhance" the compliance,
+
+00:20:43.671 --> 00:20:49.463
+training, and operations processes that are supposed to stop banned countries from getting access
+
+00:20:49.463 --> 00:20:56.483
+to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance
+
+00:20:56.483 --> 00:21:05.427
+Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS).
+
+00:21:05.427 --> 00:21:10.538
+The compliance exec will report to both the CEO and the board of directors,
+
+00:21:10.538 --> 00:21:15.205
+while the other two report to the CEO, who still has questions to answer
+
+00:21:15.205 --> 00:21:19.927
+about everything that's happened so far with his own behavior and the distribution of
+
+00:21:19.927 --> 00:21:27.648
+Nvidia's AI hardware. In the press relea … Read the full story at The Verge.
+
+00:21:27.753 --> 00:21:34.344
+From The Verge: Amazon launches AI office apps to challenge Microsoft and Google.
+
+00:21:34.449 --> 00:21:40.838
+Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows
+
+00:21:40.838 --> 00:21:48.385
+in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick
+
+00:21:48.385 --> 00:21:55.066
+Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are
+
+00:21:55.066 --> 00:22:00.802
+specifically designed to support people and agents working together in the cloud, in contrast
+
+00:22:00.802 --> 00:22:06.538
+to what Amazon describes as "bolted-on experiences" in legacy apps like Microsoft Word and
+
+00:22:06.538 --> 00:22:13.913
+PowerPoint. The new tools are being added to AWS Quick, Amazon's AI-native workspace for
+
+00:22:13.913 --> 00:22:22.246
+businesses, and provide agent-first architecture, and live data connectivity that enables connected agent … Read
+
+00:22:22.246 --> 00:22:24.792
+the full story at The Verge.
+
+00:22:24.897 --> 00:22:32.125
+From Wired: Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum
+
+00:22:32.125 --> 00:22:33.648
+Threat.
+
+00:22:33.753 --> 00:22:40.128
+Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power
+
+00:22:40.128 --> 00:22:45.456
+post-quantum cryptography—not the encryption that’s widely used today.
+
+00:22:45.561 --> 00:22:52.008
+From Wired: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of.
+
+00:22:52.113 --> 00:22:59.280
+Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically
+
+00:22:59.280 --> 00:23:05.355
+slow and has limited capabilities. It also may represent a new way forward for
+
+00:23:05.355 --> 00:23:08.160
+fully private AI tools.
+
+00:23:08.265 --> 00:23:14.208
+From Wired: ‘Like Being Friends With Your Drug Dealer’: Inside AA for AI.
+
+00:23:14.313 --> 00:23:19.021
+Experts say a new wave of AI addicts is turning to the 12-step program
+
+00:23:19.021 --> 00:23:24.388
+to break their addiction to Claude and ChatGPT. But how to stay sober in
+
+00:23:24.388 --> 00:23:28.224
+a world increasingly built around the technology?
+
+00:23:28.329 --> 00:23:34.774
+From ZDNet: Amazon’s Microsoft Office rival lets AI edit alongside you – with its own
+
+00:23:34.774 --> 00:23:36.336
+cursor.
+
+00:23:36.441 --> 00:23:44.568
+AWS Quick brings Amazon’s AI ambitions into documents, spreadsheets, and presentations.
+
+00:23:44.673 --> 00:23:51.000
+From ZDNet: Dunkin’ is giving away 1 million free coffees – how to get yours.
+
+00:23:51.105 --> 00:23:57.000
+Need a pick-me-up after the holiday? Dunkin’ is giving away 1 million free coffees
+
+00:23:57.000 --> 00:23:59.736
+today via social media.
+
+00:23:59.841 --> 00:24:06.911
+From ZDNet: Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone
+
+00:24:06.911 --> 00:24:08.736
+misses out.
+
+00:24:08.841 --> 00:24:14.280
+Apple unveils new Red-branded AirPods, HomePod and AirTag.
+
+00:24:14.385 --> 00:24:22.224
+From ZDNet: Google Search may become the world’s first mainstream AI agent in 2027.
+
+00:24:22.329 --> 00:24:26.274
+Google has a radical new vision for Search and it’ll look nothing like you’re
+
+00:24:26.274 --> 00:24:27.960
+used to.
+
+00:24:28.065 --> 00:24:35.218
+From ZDNet: Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges
+
+00:24:35.218 --> 00:24:36.936
+it anyway.
+
+00:24:37.041 --> 00:24:42.166
+‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an
+
+00:24:42.166 --> 00:24:46.752
+experienced maintainer. Here’s what happened.
+
+00:24:46.857 --> 00:24:52.440
+From OpenAI: Netomi unlocks the agentic web for the enterprise.
+
+00:24:52.545 --> 00:24:59.559
+Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital
+
+00:24:59.559 --> 00:25:02.880
+world as each customer explores it.
+
+00:25:02.985 --> 00:25:09.936
+From Hugging Face: Introducing Olmicro: Small, efficient hybrid models built in the open.
+
+00:25:10.041 --> 00:25:16.741
+From Simon Willison: Lenny's Podcast: Coding is solved—now what do we do? - Simon
+
+00:25:16.741 --> 00:25:18.384
+Willison.
+
+00:25:18.489 --> 00:25:21.975
+At one point Lenny asked me if I think we will continue to need
+
+00:25:21.975 --> 00:25:27.767
+experienced engineers, and I said: There are so many skills here around understanding what's
+
+00:25:27.767 --> 00:25:32.300
+possible to build, what's a good idea to build, what are the trade-offs in
+
+00:25:32.300 --> 00:25:37.259
+these things that we decide to go ahead and build? What are the characteristics
+
+00:25:37.259 --> 00:25:41.939
+that matter? How do you make sure it's performant and secure and all of
+
+00:25:41.939 --> 00:25:48.967
+these things. These are all responsibilities of engineers. The only one that's sort of
+
+00:25:48.967 --> 00:25:53.800
+fading away is the ability to sit down and type out the code. And
+
+00:25:53.800 --> 00:25:57.981
+typing out the code is something which a lot of people really enjoy, that
+
+00:25:57.981 --> 00:26:00.888
+was their favorite parts of the job.
+
+00:26:00.993 --> 00:26:04.440
+Google, Microsoft and NVIDIA.
+
+00:26:04.545 --> 00:26:10.440
+From Google Blog: What this year’s Black Friday trends say about how people shop.
+
+00:26:10.545 --> 00:26:16.309
+This year’s Black Friday trends reveal how shoppers used AI to research, compare, and
+
+00:26:16.309 --> 00:26:18.288
+find gifts.
+
+00:26:18.393 --> 00:26:23.856
+From Google Blog: How agents are reshaping software engineering.
+
+00:26:23.961 --> 00:26:30.503
+Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping
+
+00:26:30.503 --> 00:26:33.312
+everyday software engineering.
+
+00:26:33.417 --> 00:26:42.504
+From NVIDIA Developer: Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents.
+
+00:26:42.609 --> 00:26:48.206
+Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo
+
+00:26:48.206 --> 00:26:54.220
+RL, then measure where its behavior changes Computer-use agents must understand what is on
+
+00:26:54.220 --> 00:27:00.642
+a screen and act on that understanding. For example, in a complete business workflow,
+
+00:27:00.642 --> 00:27:04.920
+they need to find the right customer, enter data in the correct field, and
+
+00:27:04.920 --> 00:27:10.896
+check if a request was saved. Customization gives developers a…
+
+00:27:11.001 --> 00:27:12.888
+Programming.
+
+00:27:12.993 --> 00:27:20.232
+From GitHub Blog: More agents, fewer blind spots: Inside GitHub Copilot code review.
+
+00:27:20.337 --> 00:27:25.115
+Agents are writing more of our code every day, and every pull request still
+
+00:27:25.115 --> 00:27:30.648
+needs a review before it merges. Human reviewers can’t read every line of that
+
+00:27:30.648 --> 00:27:36.676
+growing volume, so teams are using AI to help. An AI reviewer has to
+
+00:27:36.676 --> 00:27:43.912
+clear a hard bar, though. If it misses real bugs, nobody trusts its silence.
+
+00:27:43.912 --> 00:27:49.940
+If it buries those bugs in false alarms, nobody reads its comments. Getting both
+
+00:27:49.940 --> 00:27:56.259
+right means finding actionable bugs, keeping false positives low, and holding latency and cost
+
+00:27:56.259 --> 00:28:02.940
+in check. At a fixed price, we’ve found that several smaller, independent reviewers using
+
+00:28:02.940 --> 00:28:09.168
+complementary models often outperform a single reviewer powered by a stronger model.
+
+00:28:09.273 --> 00:28:11.064
+Python.
+
+00:28:11.169 --> 00:28:17.472
+From Real Python: Generating Python Tests With AI: A Suite You Can Trust.
+
+00:28:17.577 --> 00:28:21.633
+Say you’ve inherited a project with no tests or so few that you can’t
+
+00:28:21.633 --> 00:28:28.305
+refactor it safely. Generating Python tests with AI seems like the quick way out,
+
+00:28:28.305 --> 00:28:32.624
+but a one-line prompt often gives you a suite that passes without catching real
+
+00:28:32.624 --> 00:28:37.944
+bugs. That’s worse than no suite at all because it falsely tells you everything
+
+00:28:37.944 --> 00:28:43.374
+is fine when it isn’t. In this guide, you’ll learn a reusable workflow for
+
+00:28:43.374 --> 00:28:46.560
+building a pytest suite you can trust.
+
+00:28:46.665 --> 00:28:48.432
+Linux.
+
+00:28:48.537 --> 00:28:57.216
+From OMG! Ubuntu: JetBrains IDEs now use GPU rendering by default on Wayland.
+
+00:28:57.321 --> 00:29:05.002
+JetBrains has enabled GPU-accelerated rendering by default for its IDEs, including IntelliJ IDEA and
+
+00:29:05.002 --> 00:29:13.243
+PyCharm, when running natively on Wayland. Version 2026.3 uses Vulkan to move more drawing
+
+00:29:13.243 --> 00:29:18.160
+work to your GPU, rather than your CPU, which has handled it by default
+
+00:29:18.160 --> 00:29:26.299
+since JetBrains’ first Wayland preview builds in 2024. This doesn’t affect IDEs running on X11
+
+00:29:26.299 --> 00:29:33.535
+or via XWayland. The move should resolve lag when scrolling, typing and resizing windows,
+
+00:29:33.535 --> 00:29:39.660
+especially on systems where fractional scaling is enabled, and help to reduce power consumption,
+
+00:29:39.660 --> 00:29:41.760
+say JetBrains.
+
+00:29:41.865 --> 00:29:50.904
+From OMG! Ubuntu: First Ubuntu 27.04 monthly snapshot released for testing.
+
+00:29:51.009 --> 00:29:58.204
+The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for
+
+00:29:58.204 --> 00:30:03.709
+download, testing and prodding about in. There’ll be at least 4 more of these ‘
+
+00:30:03.709 --> 00:30:14.084
+throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April 2027. Monthly
+
+00:30:14.084 --> 00:30:20.056
+snapshots are not alpha releases, and not any more stable, reliable or tested than
+
+00:30:20.056 --> 00:30:27.612
+a regular 27.04 daily build. Their purpose is to allow Canonical’s engineers to grease
+
+00:30:27.612 --> 00:30:31.368
+the pipes on a new(er) build process.
+
+00:30:31.473 --> 00:30:33.696
+More tech news.
+
+00:30:33.801 --> 00:30:40.065
+From Ars Technica: Amazon takes another shot at productivity software, this time with AI
+
+00:30:40.065 --> 00:30:41.736
+agents.
+
+00:30:41.841 --> 00:30:49.805
+Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.
+
+00:30:49.805 --> 00:30:55.583
+Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick, an AI
+
+00:30:55.583 --> 00:31:03.097
+assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation,
+
+00:31:03.097 --> 00:31:09.777
+and a generative AI chatbot. Like other productivity suites aimed at businesses today, the
+
+00:31:09.777 --> 00:31:17.138
+new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to
+
+00:31:17.138 --> 00:31:24.777
+emphasize users who rely on AI agents for core tasks, proactively making edits. “Agents
+
+00:31:24.777 --> 00:31:31.176
+can keep data up-to-date, leave comments or respond to them, and make tracked edits.
+
+00:31:31.281 --> 00:31:33.888
+GitHub repositories.
+
+00:31:33.993 --> 00:31:40.008
+From Hacker News: Cryptanalytic result from Anthropic: paper title leaked.
+
+00:31:40.113 --> 00:31:45.840
+From Hacker News: Jensen Huang's Return Is a Disgrace to the Tech Industry.
+
+00:31:45.945 --> 00:31:51.936
+From Hacker News: Uncovering Hidden TCP Throttling in the Linux Kernel.
+
+00:31:52.041 --> 00:31:56.376
+That's all for today. See you tomorrow.
+
+00:31:56.476 --> 00:32:01.051
+Eso es todo por hoy en Radio Tecno. Los enlaces y el texto están
+
+00:32:01.051 --> 00:32:05.112
+en las notas del episodio. Hasta mañana.

@@ -1,0 +1,628 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:09.562
+Hola. Esto es Capa 8: tecnología, ciberdefensa y poder. Hoy es sábado 5 de diciembre. Te traigo
+
+00:00:09.562 --> 00:00:13.584
+22 noticias y el análisis de las 3 más fuertes.
+
+00:00:13.684 --> 00:00:17.796
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.796 --> 00:00:23.034
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:23.034 --> 00:00:24.624
+episodio.
+
+00:00:24.724 --> 00:00:27.168
+Inteligencia artificial.
+
+00:00:27.268 --> 00:00:32.712
+Según Xataka: Gates advierte IA como amenaza para bancos y hospitales.
+
+00:00:32.812 --> 00:00:37.312
+Bill Gates, en la cumbre Future of AI del Financial Times, señaló que la
+
+00:00:37.312 --> 00:00:42.862
+inteligencia artificial puede ser usada para vulnerar sistemas críticos como los de bancos, hospitales
+
+00:00:42.862 --> 00:00:46.637
+y la red eléctrica, dado el alto nivel de complejidad del software que los
+
+00:00:46.637 --> 00:00:53.924
+sustenta. Según él, corregir esas vulnerabilidades requerirá alrededor de cinco años, incluso si se
+
+00:00:53.924 --> 00:01:00.249
+prioriza la tarea. Advierte que los modelos de IA de código abierto, sin monitorización,
+
+00:01:00.249 --> 00:01:04.049
+facilitan ataques y que la defensa será más lenta que el ataque, lo que
+
+00:01:04.049 --> 00:01:08.376
+aumentará la frecuencia de ciberincidentess en los próximos años.
+
+00:01:08.476 --> 00:01:11.016
+El análisis de Capa 8.
+
+00:01:11.116 --> 00:01:14.941
+En Capa 8 vemos que la advertencia de Bill Gates nos obliga a repensar
+
+00:01:14.941 --> 00:01:21.016
+la arquitectura del software crítico. Técnicamente, la IA puede escanear millones de líneas de
+
+00:01:21.016 --> 00:01:27.003
+código y detectar vulnerabilidades que a los humanos les llevaría años descubrir. Eso significa
+
+00:01:27.003 --> 00:01:31.716
+que, si se vuelve una herramienta de ataque, la velocidad de explotación superará con
+
+00:01:31.716 --> 00:01:36.678
+creces la de cualquier parche que logremos lanzar. En el plano de seguridad, la
+
+00:01:36.678 --> 00:01:41.441
+exposición de modelos de pesos abiertos elimina la capa de monitoría que normalmente alerta
+
+00:01:41.441 --> 00:01:47.103
+sobre usos indebidos; el atacante podría modificar sistemas de bancos, hospitales o la red
+
+00:01:47.103 --> 00:01:53.178
+eléctrica sin que los equipos de defensa perciban la intrusión. Políticamente, la dependencia de
+
+00:01:53.178 --> 00:01:57.691
+infraestructura esencial de software complejo crea un punto de presión para los estados y
+
+00:01:57.691 --> 00:02:03.491
+las grandes corporaciones. Si la IA abre la puerta a ataques masivos, la soberanía
+
+00:02:03.491 --> 00:02:08.216
+digital se vuelve un activo vulnerable y los reguladores tendrán que decidir si restringen
+
+00:02:08.216 --> 00:02:13.391
+el acceso a modelos abiertos o si imponen normas de certificación para su uso. ¿
+
+00:02:13.391 --> 00:02:18.741
+Estamos preparados para invertir los próximos cinco años en una defensa que, según Gates,
+
+00:02:18.741 --> 00:02:21.096
+llegará demasiado tarde?
+
+00:02:21.196 --> 00:02:26.808
+Según OpenAI: OpenAI y Anthropic impulsan estándares post‑cuánticos.
+
+00:02:26.908 --> 00:02:34.108
+OpenAI y Anthropic publicaron una declaración conjunta señalando vulnerabilidades en algunos algoritmos criptográficos empleados
+
+00:02:34.108 --> 00:02:40.058
+en la red. Ambas compañías recomiendan acelerar la adopción de los estándares post‑cuánticos propuestos
+
+00:02:40.058 --> 00:02:45.520
+por NIST, que no se ven afectados por esas debilidades. El llamado busca reforzar
+
+00:02:45.520 --> 00:02:50.544
+la seguridad de los sistemas antes de que la computación cuántica sea práctica.
+
+00:02:50.644 --> 00:02:53.184
+El análisis de Capa 8.
+
+00:02:53.284 --> 00:02:56.859
+En Capa 8 vemos que OpenAI y Anthropic han puesto en la mesa una
+
+00:02:56.859 --> 00:03:02.859
+vulnerabilidad que afecta a algoritmos criptográficos todavía en uso en la web. Técnicamente, la
+
+00:03:02.859 --> 00:03:07.734
+debilidad se da en esquemas que no fueron diseñados para resistir ataques cuánticos; la
+
+00:03:07.734 --> 00:03:12.209
+señal es que los métodos clásicos pueden ser quebrados con técnicas de factorización y
+
+00:03:12.209 --> 00:03:19.884
+de logaritmos discretos mejoradas. Para los desarrolladores eso implica revisar librerías, actualizar dependencias y
+
+00:03:19.884 --> 00:03:24.134
+migrar a los algoritmos que el NIST ya está estandarizando, como los basados en
+
+00:03:24.134 --> 00:03:30.021
+retículos y códigos. Desde la seguridad, la exposición de esas fallas abre una ventana
+
+00:03:30.021 --> 00:03:36.059
+para actores con recursos computacionales avanzados, que podrían interceptar comunicaciones sensibles antes de que
+
+00:03:36.059 --> 00:03:42.496
+se implemente la transición. La presión política se vuelve evidente: gobiernos y reguladores deberán
+
+00:03:42.496 --> 00:03:47.746
+impulsar la adopción rápida de los estándares post‑cuánticos, mientras que las grandes plataformas de
+
+00:03:47.746 --> 00:03:53.409
+IA buscan posicionarse como líderes en la defensa de la infraestructura digital. La cuestión
+
+00:03:53.409 --> 00:03:58.721
+que nos queda es: ¿estamos preparados para una migración masiva a criptografía post‑cuántica sin
+
+00:03:58.721 --> 00:04:01.752
+crear nuevos puntos de falla en el proceso?
+
+00:04:01.852 --> 00:04:07.608
+Según The Verge: OpenAI y Anthropic detectan fallas en criptografía de internet.
+
+00:04:07.708 --> 00:04:14.545
+OpenAI y Anthropic anunciaron que, durante pruebas internas de modelos no publicados, identificaron debilidades
+
+00:04:14.545 --> 00:04:21.683
+estructurales en los algoritmos criptográficos que protegen la red. Según su comunicado, esas vulnerabilidades
+
+00:04:21.683 --> 00:04:26.145
+están arraigadas en la matemática de los sistemas actuales y fueron reportadas de inmediato
+
+00:04:26.145 --> 00:04:31.558
+al gobierno de EE. UU. Las compañías se reconocen como parte de los "frontier SI
+
+00:04:31.558 --> 00:04:36.220
+companies" citados por la NSA, que insta a acelerar la adopción de estándares de
+
+00:04:36.220 --> 00:04:38.736
+criptografía post-cuántica.
+
+00:04:38.836 --> 00:04:41.376
+El análisis de Capa 8.
+
+00:04:41.476 --> 00:04:46.513
+En Capa 8 vemos que OpenAI y Anthropic han descubierto vulnerabilidades estructurales en los
+
+00:04:46.513 --> 00:04:53.538
+algoritmos que sostienen la criptografía de internet. Técnicamente, esas “weaknesses” provienen de la propia
+
+00:04:53.538 --> 00:04:59.588
+base matemática de los esquemas clásicos, como RSA y ECC, que resultan vulnerables frente
+
+00:04:59.588 --> 00:05:03.788
+a ataques cuánticos o a técnicas de análisis más avanzadas que los modelos de
+
+00:05:03.788 --> 00:05:09.626
+IA pueden generar. Para los desarrolladores, esto implica que los protocolos que hoy usamos
+
+00:05:09.626 --> 00:05:14.463
+para TLS, firmas digitales y claves de sesión pueden quedar obsoletos antes de lo
+
+00:05:14.463 --> 00:05:20.813
+previsto, obligando a migrar a estándares post‑cuánticos que aún están en fase de estandarización.
+
+00:05:20.813 --> 00:05:25.388
+Desde la perspectiva de seguridad, la revelación confirma que la superficie de ataque se
+
+00:05:25.388 --> 00:05:30.876
+amplía cuando la IA se vuelve capaz de explorar espacios matemáticos de forma autónoma.
+
+00:05:30.876 --> 00:05:37.101
+Los sistemas críticos –banca, infraestructura y comunicaciones gubernamentales– podrían quedar expuestos si no se
+
+00:05:37.101 --> 00:05:43.876
+adoptan rápidamente los nuevos algoritmos. La divulgación inmediata a EE. UU. muestra una coordinación con
+
+00:05:43.876 --> 00:05:48.463
+la autoridad, pero también plantea la cuestión de quién controla la información sobre esas
+
+00:05:48.463 --> 00:05:55.038
+brechas. Políticamente, la noticia refuerza la presión sobre los gobiernos para acelerar la transición
+
+00:05:55.038 --> 00:05:59.163
+a criptografía resistente al quantum, un proceso que ya está en la agenda de
+
+00:05:59.163 --> 00:06:00.864
+la NSA.
+
+00:06:00.964 --> 00:06:03.984
+Google, Microsoft y NVIDIA.
+
+00:06:04.084 --> 00:06:09.432
+Según Google Blog: Google agrega instrucciones dinámicas al Gemini API.
+
+00:06:09.532 --> 00:06:14.394
+Google anunció que la API de Gemini permite actualizar instrucciones del sistema y herramientas
+
+00:06:14.394 --> 00:06:20.632
+durante una conversación, sin perder el caché del prompt. Esta funcionalidad facilita adaptar el
+
+00:06:20.632 --> 00:06:27.194
+comportamiento del modelo en tiempo real según el contexto. Los desarrolladores podrán modificar parámetros
+
+00:06:27.194 --> 00:06:32.424
+operativos sin reiniciar la sesión, manteniendo la continuidad del diálogo.
+
+00:06:32.524 --> 00:06:38.160
+Según NVIDIA Blog: NVIDIA acelera la corrección de errores cuánticos con IA.
+
+00:06:38.260 --> 00:06:43.060
+En la GTC de Washington, Sam Stanwyck de NVIDIA anunció avances para reducir la
+
+00:06:43.060 --> 00:06:49.347
+brecha entre los procesadores cuánticos actuales y máquinas útiles. Presentó los sistemas Groq 3
+
+00:06:49.347 --> 00:06:56.185
+LPX, diseñados para decodificar errores cuánticos en microsegundos, superando a FPGA en pruebas con
+
+00:06:56.185 --> 00:07:02.272
+códigos Gross y Surface. También destacó que la IA permite actualizar decodificadores por software
+
+00:07:02.272 --> 00:07:07.656
+y que GPUs como la Blackwell mejoran la velocidad de decodificación seis veces.
+
+00:07:07.756 --> 00:07:13.776
+Según NVIDIA Developer: NVIDIA NIM Tuning duplica el rendimiento de modelos abiertos.
+
+00:07:13.876 --> 00:07:18.851
+NVIDIA presenta su herramienta NIM Tuning, que permite acelerar el procesamiento de modelos de
+
+00:07:18.851 --> 00:07:25.426
+código abierto hasta el doble. La solución optimiza la selección de checkpoints, precisión, motor
+
+00:07:25.426 --> 00:07:30.813
+de inferencia y ajustes de caché KV, tamaños de lote, gráficos CUDA y decodificación
+
+00:07:30.813 --> 00:07:36.863
+especulativa. Con ella, los equipos de inferencia reducen semanas de trabajo de afinación a
+
+00:07:36.863 --> 00:07:41.701
+una fase mucho más rápida, logrando cumplir metas de latencia y rendimiento en cada
+
+00:07:41.701 --> 00:07:43.152
+GPU.
+
+00:07:43.252 --> 00:07:45.216
+Ciberdefensa.
+
+00:07:45.316 --> 00:07:50.328
+Según Segu-Info: IA y rumores de ruptura del cifrado cuántico.
+
+00:07:50.428 --> 00:07:54.315
+El artículo critica los rumores de que empresas de IA habrían roto el cifrado
+
+00:07:54.315 --> 00:08:00.828
+mediante computación cuántica. Recuerda que el algoritmo de Shor muestra que RSA sería vulnerable
+
+00:08:00.828 --> 00:08:06.153
+solo si existieran computadoras cuánticas capaces de factorizar números grandes, lo cual aún no
+
+00:08:06.153 --> 00:08:12.378
+ocurre. Señala que las máquinas cuánticas actuales apenas factorizan números menores a 15 y
+
+00:08:12.378 --> 00:08:18.178
+que la mayoría de los anuncios son exageraciones sin base práctica. Concluye que, aunque
+
+00:08:18.178 --> 00:08:23.590
+la investigación cuántica avanza, no hay evidencia de una amenaza inmediata al cifrado usado
+
+00:08:23.590 --> 00:08:25.200
+en internet.
+
+00:08:25.300 --> 00:08:30.432
+Según Kaspersky: Guía de Kaspersky para empleados ante ciberataques.
+
+00:08:30.532 --> 00:08:35.669
+Kaspersky advierte que, pese a contar con SOC y herramientas avanzadas, la falta de
+
+00:08:35.669 --> 00:08:41.394
+preparación de empleados no técnicos sigue siendo la mayor vulnerabilidad. La guía muestra cómo
+
+00:08:41.394 --> 00:08:46.557
+la desinformación y la presión emocional pueden llevar a errores, como confirmar falsos inicios
+
+00:08:46.557 --> 00:08:52.494
+de sesión, y agravar un incidente. Se describen casos reales, incluido un ataque a
+
+00:08:52.494 --> 00:08:56.757
+un contratista de Uber que culminó en acceso a Slack y Google Workspace, y
+
+00:08:56.757 --> 00:09:00.816
+se subraya la necesidad de reportar incidentes sin temor.
+
+00:09:00.916 --> 00:09:07.176
+Según BleepingComputer: Mixpanel sufre brecha de seguridad por vulnerabilidad externa.
+
+00:09:07.276 --> 00:09:12.913
+Mixpanel informó que un incidente de seguridad ocurrió cuando atacantes aprovecharon una vulnerabilidad en
+
+00:09:12.913 --> 00:09:18.213
+un software de terceros para acceder sin autorización a sus sistemas. La empresa ha
+
+00:09:18.213 --> 00:09:23.513
+comunicado la situación a sus clientes, indicando que la brecha provino de componentes externos
+
+00:09:23.513 --> 00:09:28.288
+y no de su plataforma principal. No se detallan más datos sobre el alcance
+
+00:09:28.288 --> 00:09:31.296
+ni las medidas correctivas adoptadas.
+
+00:09:31.396 --> 00:09:37.680
+Según The Hacker News: OpenAI y Anthropic detectan vulnerabilidades criptográficas en IA.
+
+00:09:37.780 --> 00:09:43.130
+OpenAI y Anthropic anunciaron que, durante pruebas de modelos de IA aún no publicados,
+
+00:09:43.130 --> 00:09:49.680
+identificaron debilidades criptográficas que afectan protocolos de internet. Las fallas están en la matemática
+
+00:09:49.680 --> 00:09:56.267
+subyacente y existían desde antes, según los investigadores. Este hallazgo coincide con la reciente
+
+00:09:56.267 --> 00:10:00.912
+alerta del gobierno de EE.UU. sobre riesgos en la seguridad de la red.
+
+00:10:01.012 --> 00:10:07.656
+Según Dark Reading: Cientos de miles de PLCs vulnerables por nuevas fallas en CODESYS.
+
+00:10:07.756 --> 00:10:14.656
+CODESYS ha publicado 40 vulnerabilidades que afectan a millones de controladores lógicos programables. Los
+
+00:10:14.656 --> 00:10:19.143
+fallos pueden permitir la manipulación de equipos críticos de seguridad y la interrupción de
+
+00:10:19.143 --> 00:10:24.381
+procesos industriales. Los fabricantes advierten que la corrección no es trivial y que la
+
+00:10:24.381 --> 00:10:30.518
+exposición persiste mientras no se apliquen los parches. La situación genera preocupación en sectores
+
+00:10:30.518 --> 00:10:34.488
+que dependen de la automatización para operar de forma segura.
+
+00:10:34.588 --> 00:10:40.632
+Según CISA: CISA incorpora tres vulnerabilidades explotadas al catálogo KEV.
+
+00:10:40.732 --> 00:10:46.569
+CISA añadió tres nuevas vulnerabilidades con evidencia de explotación activa al catálogo Known Exploited
+
+00:10:46.569 --> 00:10:53.594
+Vulnerabilities. Son dos en Ping Identity PingIDM y una en Microsoft Azure API Management,
+
+00:10:53.594 --> 00:10:59.894
+todas con riesgo alto para entornos federales. El mandato operativo BOD 26‑04 obliga a
+
+00:10:59.894 --> 00:11:04.457
+las agencias federales a priorizar su corrección en activos expuestos y recomienda a otras
+
+00:11:04.457 --> 00:11:10.707
+organizaciones adoptar una gestión de vulnerabilidades basada en riesgo. CISA invita a reportar otras
+
+00:11:10.707 --> 00:11:14.688
+vulnerabilidades explotadas para su posible inclusión.
+
+00:11:14.788 --> 00:11:21.648
+Según Segu-Info: NSA advierte ruptura en curvas ECC de 256 bits.
+
+00:11:21.748 --> 00:11:27.048
+La NSA emitió un comunicado instando a una transición inmediata a criptografía poscuántica tras
+
+00:11:27.048 --> 00:11:32.335
+recibir avisos de empresas de superinteligencia sobre vulnerabilidades en algoritmos de curva elíptica de
+
+00:11:32.335 --> 00:11:41.973
+256 bits, como P‑256 y Ed25519. Señala que los adversarios ya están recolectando datos cifrados
+
+00:11:41.973 --> 00:11:48.698
+para descifrarlos cuando tengan capacidad cuántica. Recomienda registrar y revisar los algoritmos usados en
+
+00:11:48.698 --> 00:11:55.348
+sistemas críticos, priorizando la eliminación de curvas y grupos obsoletos. El mensaje indica que
+
+00:11:55.348 --> 00:12:00.235
+la debilidad no expone sistemas en operación, pero reduce la seguridad esperada de los
+
+00:12:00.235 --> 00:12:02.424
+parámetros actuales.
+
+00:12:02.524 --> 00:12:09.432
+Según BleepingComputer: Anthropic y OpenAI detectan vulnerabilidades en la criptografía de Internet.
+
+00:12:09.532 --> 00:12:15.294
+Investigadores de Anthropic y OpenAI anunciaron que han encontrado debilidades en los algoritmos criptográficos
+
+00:12:15.294 --> 00:12:20.807
+que protegen las comunicaciones en la red. Cada compañía descubrió de forma independiente estas
+
+00:12:20.807 --> 00:12:25.344
+fallas, lo que indica que los mecanismos actuales pueden no ser tan robustos como
+
+00:12:25.344 --> 00:12:30.657
+se creía. No se detallan los tipos de vulnerabilidades ni las posibles soluciones en
+
+00:12:30.657 --> 00:12:32.424
+el comunicado.
+
+00:12:32.524 --> 00:12:38.232
+Según The Hacker News: FBI alerta sobre IA autónoma usada por hackers.
+
+00:12:38.332 --> 00:12:43.469
+El FBI informó que grupos de hackers están empleando marcos de inteligencia artificial autónoma
+
+00:12:43.469 --> 00:12:49.182
+para atacar a gobiernos, fuerzas de seguridad y sectores críticos a nivel mundial. Estas
+
+00:12:49.182 --> 00:12:54.382
+herramientas automatizan etapas de la intrusión, desde la recolección de información hasta el robo
+
+00:12:54.382 --> 00:13:00.019
+de datos, aunque siguen bajo control humano. Las campañas se detectaron desde al menos
+
+00:13:00.019 --> 00:13:03.432
+octubre y apuntan a infraestructura esencial.
+
+00:13:03.532 --> 00:13:05.760
+Poder y tecnología.
+
+00:13:05.860 --> 00:13:11.760
+Según El País: EE UU solicita a IA pausar investigación criptográfica.
+
+00:13:11.860 --> 00:13:16.460
+La NSA ha pedido a Anthropic y OpenAI que limiten sus trabajos en criptografía
+
+00:13:16.460 --> 00:13:22.285
+a equipos pequeños y aislados. La solicitud surge después de que ambas compañías compartieran
+
+00:13:22.285 --> 00:13:27.610
+sus últimos hallazgos con la agencia. La preocupación es que un avance inesperado pueda
+
+00:13:27.610 --> 00:13:33.385
+comprometer la seguridad de las comunicaciones cifradas del Gobierno. La petición se realizó hace
+
+00:13:33.385 --> 00:13:37.368
+varias semanas, según fuentes estadounidenses.
+
+00:13:37.468 --> 00:13:42.888
+Según Infobae: OpenAI y Anthropic hallan fallas en criptografía actual.
+
+00:13:42.988 --> 00:13:49.175
+OpenAI y Anthropic anunciaron que sus investigadores descubrieron vulnerabilidades en algunos sistemas criptográficos que
+
+00:13:49.175 --> 00:13:54.463
+protegen internet, sin que afecten los estándares postcuánticos del NIST ni representen un riesgo
+
+00:13:54.463 --> 00:14:00.313
+inmediato para el público. Informaron al gobierno de EE. UU. y colaboraron en la divulgación
+
+00:14:00.313 --> 00:14:05.913
+responsable. Ambas compañías respaldan la urgencia del gobierno de acelerar la transición a la
+
+00:14:05.913 --> 00:14:11.913
+criptografía postcuántica y afirman que sus propios sistemas críticos ya completaron esa migración, mientras
+
+00:14:11.913 --> 00:14:15.336
+limitan el acceso a los detalles de los hallazgos.
+
+00:14:15.436 --> 00:14:20.880
+Según EFF: Congreso votará ley que amenaza cifrado en mensajería.
+
+00:14:20.980 --> 00:14:25.317
+El Congreso evaluará la inclusión del STOP CSAM Act en la versión del NDAA,
+
+00:14:25.317 --> 00:14:31.355
+un proyecto que permitiría demandas privadas contra plataformas que supuestamente faciliten la explotación infantil,
+
+00:14:31.355 --> 00:14:37.217
+incluso sin conocer el contenido. La norma podría obligar a servicios de mensajería cifrada
+
+00:14:37.217 --> 00:14:43.080
+a debilitar o abandonar el cifrado para evitar litigios. El proyecto contempla una defensa
+
+00:14:43.080 --> 00:14:49.005
+basada en la imposibilidad tecnológica, pero esta resultaría insuficiente para evitar procesos judiciales y
+
+00:14:49.005 --> 00:14:51.000
+costos asociados.
+
+00:14:51.100 --> 00:14:56.856
+Según Rest of World: Venta de Character.AI plantea dudas sobre privacidad.
+
+00:14:56.956 --> 00:15:03.356
+La plataforma de chatbots Companion, Character.AI, busca vender su aplicación y negocio, incluyendo una
+
+00:15:03.356 --> 00:15:08.268
+gran cantidad de datos de usuarios, por 32 millones de dólares en efectivo y otras
+
+00:15:08.268 --> 00:15:14.893
+consideraciones. La operación plantea interrogantes sobre quién será responsable de proteger los chats privados
+
+00:15:14.893 --> 00:15:19.231
+de sus usuarios a nivel global. Hasta el momento no se ha detallado qué
+
+00:15:19.231 --> 00:15:23.400
+medidas de seguridad o garantías se mantendrán tras la venta.
+
+00:15:23.500 --> 00:15:29.256
+Según elDiario.es: Meta acusada de no frenar anuncios fraudulentos en EU.
+
+00:15:29.356 --> 00:15:34.018
+La Comisión Europea sostiene que Meta permitió la difusión de millones de anuncios engañosos
+
+00:15:34.018 --> 00:15:40.506
+en Facebook e Instagram, vulnerando la Ley de Servicios Digitales. Según la investigación, la
+
+00:15:40.506 --> 00:15:45.193
+empresa no evaluó adecuadamente el riesgo ni adoptó medidas para detectar cuentas falsas que
+
+00:15:45.193 --> 00:15:51.481
+publican estos anuncios, muchos con contenido generado por IA que imita a personajes públicos.
+
+00:15:51.481 --> 00:15:55.743
+Los usuarios que hacen clic son redirigidos a sitios que intentan obtener sus datos
+
+00:15:55.743 --> 00:16:01.493
+de pago. Si se confirman los hallazgos, la multa podría alcanzar el 6 % de
+
+00:16:01.493 --> 00:16:04.056
+la facturación global de Meta.
+
+00:16:04.156 --> 00:16:06.192
+Más tecnología.
+
+00:16:06.292 --> 00:16:11.304
+Según Xataka: OpenAI dispara su gasto y revisa valoración.
+
+00:16:11.404 --> 00:16:18.291
+OpenAI está proyectando gastar 45.000 millones de dólares en 2026, un 80 % más de lo
+
+00:16:18.291 --> 00:16:23.804
+previsto, impulsado por inversiones en cómputo, centros de datos y talento para competir con
+
+00:16:23.804 --> 00:16:31.129
+Anthropic. La empresa espera que sus ingresos se tripliquen el próximo año, alcanzando 105.000 millones,
+
+00:16:31.129 --> 00:16:34.991
+y defiende su modelo como una apuesta de crecimiento a largo plazo con altos
+
+00:16:34.991 --> 00:16:40.816
+costos iniciales. Su ronda de financiación actual ha visto bajar la valoración objetivo de
+
+00:16:40.816 --> 00:16:46.979
+1,4 a 1,25 billones, mientras la salida a bolsa de Anthropic ha presionado su posición en
+
+00:16:46.979 --> 00:16:48.600
+el mercado.
+
+00:16:48.700 --> 00:16:53.880
+Según Infobae: Mercado Libre bloquea IA para compras en su sitio.
+
+00:16:53.980 --> 00:16:59.392
+Mercado Libre añadió restricciones en su archivo robots.txt para impedir que asistentes de
+
+00:16:59.392 --> 00:17:05.805
+IA como ChatGPT, Claude y Perplexity accedan a sus páginas y realicen búsquedas, comparaciones
+
+00:17:05.805 --> 00:17:10.805
+o compras en nombre de los usuarios. La medida busca evitar que estos agentes
+
+00:17:10.805 --> 00:17:14.855
+ordenen productos fuera de la lógica de la plataforma y reduzcan la información que
+
+00:17:14.855 --> 00:17:20.892
+la empresa recoge sobre los compradores. La compañía indica que desarrollará su propia tecnología
+
+00:17:20.892 --> 00:17:26.830
+de agentes internos y no ofrecerá su inventario a plataformas externas. Amazon también ha
+
+00:17:26.830 --> 00:17:30.864
+limitado el acceso de varios agentes de compra a su sitio.
+
+00:17:30.964 --> 00:17:34.728
+Y para practicar, la noticia del día en inglés.
+
+00:17:34.833 --> 00:17:40.032
+From The Verge: AI firms find flaws in internet security.
+
+00:17:40.137 --> 00:17:45.248
+Two leading AI companies say they discovered weaknesses in the math that protects online
+
+00:17:45.248 --> 00:17:52.143
+data. The problems are built into current encryption methods. They told the government right
+
+00:17:52.143 --> 00:17:57.184
+away. They also said they are part of a group that the security agency
+
+00:17:57.184 --> 00:18:01.704
+wants to help move to new, quantum‑resistant encryption.
+
+00:18:01.804 --> 00:18:09.168
+Eso es todo por hoy en Capa 8. Si te sirvió, compartilo. Hasta mañana.

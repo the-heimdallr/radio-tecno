@@ -1,0 +1,210 @@
+<!doctype html>
+<!-- Plantilla de la página "escuchar leyendo". podcast.py la copia a publico/ y cambia Línea de Comando.
+     Lee episodios/AAAA-MM-DD.json (fichas [ms, texto] de cada tramo) y marca la palabra que suena. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línea de Comando · Escuchar leyendo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-192.png">
+<style>
+  :root { color-scheme: dark; --fondo: #111827; --letra: #e5e7eb; --marca: #ffd54a; --tramo: rgba(255, 255, 255, .07); --en: #60a5fa; }
+  body { font-family: system-ui, sans-serif; max-width: 46rem; margin: auto; padding: 0 1rem 40vh; line-height: 1.6; font-size: 1.15rem;
+         background: var(--fondo); color: var(--letra); }
+  a { color: var(--en); }
+  header { position: sticky; top: 0; padding: .6rem 0; background: var(--fondo); border-bottom: 1px solid #fff2; z-index: 1; }
+  header a { font-size: .9rem; }
+  .compartir { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; font-size: .9rem; margin-top: .3rem; }
+  .compartir button { font: inherit; padding: .2rem .6rem; }
+  #aviso { font-size: .85rem; color: var(--marca); }
+  audio { width: 100%; }
+  .controles { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; font-size: .9rem; }
+  .controles button { font: inherit; padding: .2rem .6rem; }
+  .controles button.activo { font-weight: bold; outline: 2px solid var(--en); }
+  h2 { font-size: 1.3rem; margin: 1.6rem 0 .3rem; }
+  h3 { font-size: 1.1rem; margin: 1rem 0 .2rem; }
+  p, h2, h3 { padding: .1rem .4rem; border-radius: .3rem; }
+  .en { border-left: 4px solid var(--en); }
+  .en::before { content: "EN"; font-size: .7rem; font-weight: bold; color: var(--en); margin-right: .4rem; }
+  .sonando { background: var(--tramo); }
+  span[data-ms] { cursor: pointer; border-radius: .2rem; }
+  span.marca { background: var(--marca); color: #000; }
+  .parte { margin-top: 2rem; padding: .3rem .5rem; background: var(--tramo); font-weight: bold; }
+</style>
+</head>
+<body>
+<header>
+  <a href="./">← Todos los episodios</a>
+  <audio id="audio" controls preload="metadata"></audio>
+  <div class="controles">
+    Velocidad:
+    <button data-vel="0.8">0.8×</button><button data-vel="0.9">0.9×</button><button data-vel="1" class="activo">1×</button><button data-vel="1.15">1.15×</button><button data-vel="1.25">1.25×</button><button data-vel="1.5">1.5×</button><button data-vel="1.75">1.75×</button><button data-vel="2">2×</button>
+    <label><input type="checkbox" id="seguir" checked> Seguir el texto</label>
+  </div>
+  <div class="compartir">
+    Compartir:
+    <button id="c-audio">🎧 Audio</button><button id="c-texto">📝 Texto</button><button id="c-link">🔗 Link</button>
+    <span id="aviso" aria-live="polite"></span>
+  </div>
+</header>
+<main id="texto"><p>Cargando…</p></main>
+<script>
+const audio = document.getElementById("audio");
+const texto = document.getElementById("texto");
+const seguir = document.getElementById("seguir");
+const aviso = document.getElementById("aviso");
+let dia = new URLSearchParams(location.search).get("e") || "";
+const palabras = [];  // [ms, span, elemento del tramo], en orden
+let actual = -1;
+let tramos = [];      // para armar el texto que se comparte
+let tituloEpisodio = document.title;
+
+// Sin ?e= (por ejemplo, al abrir la app) muestra el episodio más nuevo.
+const elegirDia = dia ? Promise.resolve() : fetch("episodios.json").then(r => r.json()).then(lista => {
+  dia = lista[0].id.slice(-10);
+  history.replaceState(null, "", `?e=${dia}`);
+});
+
+elegirDia.then(() => Promise.all([
+  fetch(`episodios/${encodeURIComponent(dia)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)),
+  fetch("episodios.json").then(r => r.json()).catch(() => []),
+])).then(([datos, lista]) => {
+  const ep = lista.find(e => e.id.endsWith(dia));
+  if (ep) { tituloEpisodio = ep.titulo; document.title = ep.titulo; }
+  tramos = datos.tramos;
+  audio.src = `episodios/${encodeURIComponent(dia)}.mp3`;
+  if ("mediaSession" in navigator) {  // título e ícono en la pantalla bloqueada
+    navigator.mediaSession.metadata = new MediaMetadata({ title: tituloEpisodio, artist: "Línea de Comando",
+      artwork: [{ src: "icono-512.png", sizes: "512x512", type: "image/png" }] });
+  }
+  texto.textContent = "";
+  let idiomaAnterior = null;
+  for (const tramo of datos.tramos) {
+    if (tramo.idioma !== idiomaAnterior && tramo.idioma === "en" && idiomaAnterior !== null) {
+      const parte = document.createElement("div");
+      parte.className = "parte"; parte.textContent = "English";
+      texto.append(parte);
+    }
+    idiomaAnterior = tramo.idioma;
+    const el = document.createElement({ seccion: "h2", titulo: "h3" }[tramo.tipo] || "p");
+    if (tramo.idioma === "en") el.className = "en";
+    el.lang = tramo.idioma;
+    for (const [ms, trozo] of tramo.fichas) {
+      if (ms < 0) { el.append(trozo); continue; }
+      const span = document.createElement("span");
+      span.textContent = trozo; span.dataset.ms = ms;
+      span.onclick = () => { audio.currentTime = ms / 1000; audio.play(); };
+      el.append(span);
+      palabras.push([ms, span, el]);
+    }
+    texto.append(el);
+  }
+  const guardado = Number(localStorage.getItem(`radio-${dia}`) || 0);
+  if (guardado) audio.currentTime = guardado;
+}).catch(() => { texto.innerHTML = "<p>No encontré ese episodio. <a href='./'>Ver la lista</a>.</p>"; });
+
+function marcar() {
+  const ahora = audio.currentTime * 1000;
+  let a = 0, b = palabras.length - 1, i = -1;
+  while (a <= b) {  // búsqueda binaria: la última palabra que ya empezó
+    const m = (a + b) >> 1;
+    if (palabras[m][0] <= ahora) { i = m; a = m + 1; } else { b = m - 1; }
+  }
+  if (i !== actual) {
+    const anterior = palabras[actual];
+    if (anterior) anterior[1].classList.remove("marca");
+    if (i >= 0) {
+      const [, span, el] = palabras[i];
+      span.classList.add("marca");
+      if (!anterior || anterior[2] !== el) {
+        if (anterior) anterior[2].classList.remove("sonando");
+        el.classList.add("sonando");
+        if (seguir.checked) el.scrollIntoView({ block: "center", behavior: "smooth" });
+      }
+    }
+    actual = i;
+  }
+  if (!audio.paused) requestAnimationFrame(marcar);
+}
+audio.addEventListener("play", () => requestAnimationFrame(marcar));
+audio.addEventListener("seeked", marcar);
+audio.addEventListener("timeupdate", () => localStorage.setItem(`radio-${dia}`, audio.currentTime.toFixed(1)));
+// Velocidad: se recuerda entre episodios. defaultPlaybackRate la mantiene aunque cambie el audio.
+function velocidad(valor) {
+  audio.defaultPlaybackRate = audio.playbackRate = valor;
+  document.querySelectorAll("[data-vel]").forEach(b => b.classList.toggle("activo", Number(b.dataset.vel) === valor));
+  try { localStorage.setItem("radio-velocidad", valor); } catch {}
+}
+for (const boton of document.querySelectorAll("[data-vel]")) boton.onclick = () => velocidad(Number(boton.dataset.vel));
+try { const guardada = Number(localStorage.getItem("radio-velocidad")); if (guardada) velocidad(guardada); } catch {}
+audio.addEventListener("loadedmetadata", () => { audio.playbackRate = audio.defaultPlaybackRate; });
+
+// ---- Compartir (WhatsApp u otra app) con el menú de compartir del celular ----
+const linkEpisodio = () => new URL(`escuchar.html?e=${dia}`, location.href).href;
+const avisar = mensaje => { aviso.textContent = mensaje; if (mensaje) setTimeout(() => aviso.textContent = "", 6000); };
+
+function textoEpisodio() {
+  const partes = [tituloEpisodio];
+  let idiomaAnterior = null;
+  for (const tramo of tramos) {
+    if (tramo.idioma === "en" && idiomaAnterior === "es") partes.push("━━ English ━━");
+    idiomaAnterior = tramo.idioma;
+    const linea = tramo.fichas.map(f => f[1]).join("").trim();
+    if (linea) partes.push(tramo.tipo === "seccion" ? `*${linea}*` : linea);  // *negrita* en WhatsApp
+  }
+  partes.push(`🎧 ${linkEpisodio()}`);
+  return partes.join("\n\n");
+}
+
+async function compartir(datos, alternativa) {
+  try {
+    if (navigator.share && (!datos.files || navigator.canShare?.(datos))) { await navigator.share(datos); return; }
+  } catch (error) {
+    if (error.name === "AbortError") return;  // la persona cerró el menú
+    if (error.name === "NotAllowedError") return avisar("Tocá el botón de nuevo para compartir.");
+  }
+  await alternativa();
+}
+
+document.getElementById("c-link").onclick = () => compartir(
+  { title: tituloEpisodio, text: tituloEpisodio, url: linkEpisodio() },
+  async () => window.open(`https://wa.me/?text=${encodeURIComponent(`${tituloEpisodio}\n${linkEpisodio()}`)}`, "_blank"));
+
+document.getElementById("c-texto").onclick = () => {
+  if (!tramos.length) return avisar("Todavía se está cargando el texto.");
+  const contenido = textoEpisodio();
+  compartir({ title: tituloEpisodio, text: contenido }, async () => {
+    await navigator.clipboard.writeText(contenido);
+    avisar("Texto copiado: pegalo en WhatsApp.");
+  });
+};
+
+let archivo = null;  // el MP3 ya bajado, para no bajarlo dos veces
+document.getElementById("c-audio").onclick = async () => {
+  if (!archivo) {
+    avisar("Preparando el audio…");
+    const inicio = Date.now();
+    try {
+      const blob = await (await fetch(`episodios/${dia}.mp3`)).blob();
+      archivo = new File([blob], `linea-de-comando-${dia}.mp3`, { type: "audio/mpeg" });
+    } catch { return avisar("No pude bajar el audio. Probá de nuevo con señal."); }
+    // El celular solo abre el menú de compartir justo después de un toque: si la bajada
+    // tardó, hace falta un toque nuevo.
+    if (Date.now() - inicio > 3000) return avisar("Audio listo: tocá 🎧 Audio de nuevo para enviarlo.");
+  }
+  avisar("");
+  await compartir({ files: [archivo], title: tituloEpisodio }, async () => {
+    // En la PC o en navegadores que no comparten archivos: se descarga y se manda a mano.
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(archivo), download: archivo.name });
+    a.click();
+    avisar("Este navegador no comparte archivos: lo bajé para que lo mandes a mano.");
+  });
+};
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>

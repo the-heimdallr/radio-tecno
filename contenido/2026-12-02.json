@@ -1,0 +1,474 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+   "titulo_original": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+   "enlace": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+   "titulo_original": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+   "enlace": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Lo que se ve de tu móvil sin desbloquearlo: notificaciones, asistente y atajos, y cómo cerrarlo en iPhone, Pixel y Samsung",
+   "titulo_original": "Lo que se ve de tu móvil sin desbloquearlo: notificaciones, asistente y atajos, y cómo cerrarlo en iPhone, Pixel y Samsung",
+   "enlace": "https://wwwhatsnew.com/2026/12/02/que-se-ve-movil-bloqueado-pantalla-bloqueo-iphone-android/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Elegir un móvil de gama media: qué mirar de verdad antes que los megapíxeles (y qué te garantiza ya la ley europea)",
+   "titulo_original": "Elegir un móvil de gama media: qué mirar de verdad antes que los megapíxeles (y qué te garantiza ya la ley europea)",
+   "enlace": "https://wwwhatsnew.com/2026/12/02/elegir-movil-gama-media-actualizaciones-bateria-ecodiseno/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa",
+   "titulo_original": "Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa",
+   "enlace": "https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "Xataka",
+   "titulo": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build",
+   "titulo_original": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build",
+   "enlace": "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "MuyLinux",
+   "titulo": "Raspberry Pi OS pasa a publicar imágenes diarias por seguridad",
+   "titulo_original": "Raspberry Pi OS pasa a publicar imágenes diarias por seguridad",
+   "enlace": "https://www.muylinux.com/2026/12/01/raspberry-pi-os-imagenes-diarias/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Linux Adictos",
+   "titulo": "He sustituido mi SSD con Batocera por Bazzite. Estos son los motivos y los resultados",
+   "titulo_original": "He sustituido mi SSD con Batocera por Bazzite. Estos son los motivos y los resultados",
+   "enlace": "https://www.linuxadictos.com/he-sustituido-mi-ssd-con-batocera-por-bazzite-estos-son-los-motivos-y-los-resultados.html",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Linux Adictos",
+   "titulo": "Miracle-WM 0.12 recupera las ventanas gelatinosas de Compiz en Wayland",
+   "titulo_original": "Miracle-WM 0.12 recupera las ventanas gelatinosas de Compiz en Wayland",
+   "enlace": "https://www.linuxadictos.com/miracle-wm-0-12-recupera-las-ventanas-gelatinosas-de-compiz-en-wayland.html",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Ubunlog",
+   "titulo": "Linux Mint podría ofrecer también versiones GNOME y KDE",
+   "titulo_original": "Linux Mint podría ofrecer también versiones GNOME y KDE",
+   "enlace": "https://ubunlog.com/linux-mint-podria-ofrecer-tambien-versiones-gnome-y-kde/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "Wikipedia revela cuáles fueron los artículos más leídos de 2026: así quedó el Top 10",
+   "titulo_original": "Wikipedia revela cuáles fueron los artículos más leídos de 2026: así quedó el Top 10",
+   "enlace": "https://hipertextual.com/internet/wikipedia-articulos-mas-leidos-2026/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Ergo, la nueva IA de Amazon que programa software y ordena correos sin intervención humana",
+   "titulo_original": "Ergo, la nueva IA de Amazon que programa software y ordena correos sin intervención humana",
+   "enlace": "https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Microsoft admite que el Explorador de Windows 11 iba lento y asegura que ya está solucionado",
+   "titulo_original": "Microsoft admite que el Explorador de Windows 11 iba lento y asegura que ya está solucionado",
+   "enlace": "https://www.muycomputer.com/2026/12/01/microsoft-admite-que-el-explorador-de-windows-11-iba-lento-y-asegura-que-ya-va-mas-rapido/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "El plan de XPENG para llevar la IA al plano físico con robots, autos eléctricos y aeronaves",
+   "titulo_original": "El plan de XPENG para llevar la IA al plano físico con robots, autos eléctricos y aeronaves",
+   "enlace": "https://es.wired.com/articulos/el-plan-de-xpeng-para-llevar-la-ia-al-plano-fisico-con-robots-autos-electricos-y-aeronaves",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
+   "titulo_original": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
+   "enlace": "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Google will allow you to opt out of AI training without losing your search history",
+   "titulo_original": "Google will allow you to opt out of AI training without losing your search history",
+   "enlace": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Anthropic seemed poised to end privacy — then its research dropped",
+   "titulo_original": "Anthropic seemed poised to end privacy — then its research dropped",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+   "titulo_original": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+   "enlace": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Muse Charm launches this week, and it’s going on sale today",
+   "titulo_original": "Muse Charm launches this week, and it’s going on sale today",
+   "enlace": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+   "titulo_original": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+   "enlace": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "titulo_original": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "enlace": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+   "titulo_original": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+   "enlace": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "titulo_original": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "enlace": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+   "titulo_original": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+   "enlace": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "titulo_original": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "enlace": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+   "titulo_original": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+   "enlace": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Pop!_OS just became my favorite OS, hands down – here’s why",
+   "titulo_original": "Pop!_OS just became my favorite OS, hands down – here’s why",
+   "enlace": "https://www.zdnet.com/tech/pop_os-26-04-release-favorite-os/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
+   "titulo_original": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
+   "enlace": "https://www.zdnet.com/tech/youtube-recap-2026/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
+   "titulo_original": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
+   "enlace": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+   "titulo_original": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+   "enlace": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
+   "titulo_original": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
+   "enlace": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "OpenAI and AWS expand partnership at re:Invent",
+   "titulo_original": "OpenAI and AWS expand partnership at re:Invent",
+   "enlace": "https://openai.com/index/openai-aws-reinvent-2026",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Google DeepMind",
+   "titulo": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "titulo_original": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "enlace": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "titulo_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "enlace": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Simon Willison",
+   "titulo": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "titulo_original": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "enlace": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Android’s December update can tap to share Google Photos and turn ASL into text",
+   "titulo_original": "Android’s December update can tap to share Google Photos and turn ASL into text",
+   "enlace": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Xbox finds a way forward for its Blade game and Arkane",
+   "titulo_original": "Xbox finds a way forward for its Blade game and Arkane",
+   "enlace": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "4 new updates in the Android 17 December release",
+   "titulo_original": "4 new updates in the Android 17 December release",
+   "enlace": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "December Android Drop: Share moments with tap to share, video maker, and more",
+   "titulo_original": "December Android Drop: Share moments with tap to share, video maker, and more",
+   "enlace": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "titulo_original": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "enlace": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Blog",
+   "titulo": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "titulo_original": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "enlace": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Developer",
+   "titulo": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+   "titulo_original": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+   "enlace": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "GitHub Blog",
+   "titulo": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "titulo_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "enlace": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Python",
+   "fuente": "Real Python",
+   "titulo": "Step 5 Draws a Python Reading a Book",
+   "titulo_original": "Step 5 Draws a Python Reading a Book",
+   "enlace": "https://realpython.com/ai-benchmark-step-5/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "Linux App Release Roundup (November 2026)",
+   "titulo_original": "Linux App Release Roundup (November 2026)",
+   "enlace": "https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-november-2026",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "NVIDIA RTX Spark laptops can now run Ubuntu (experimentally)",
+   "titulo_original": "NVIDIA RTX Spark laptops can now run Ubuntu (experimentally)",
+   "enlace": "https://www.omgubuntu.co.uk/2026/12/ubuntu-nvidia-rtx-spark-laptops",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "Miracle-wm 0.12 now supports Compiz-style wobbly windows",
+   "titulo_original": "Miracle-wm 0.12 now supports Compiz-style wobbly windows",
+   "enlace": "https://www.omgubuntu.co.uk/2026/11/miracle-wm-adds-support-for-wobbly-windows",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Ars Technica",
+   "titulo": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "titulo_original": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "enlace": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Ars Technica",
+   "titulo": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+   "titulo_original": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+   "enlace": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Warren Buffett has died",
+   "titulo_original": "Warren Buffett has died",
+   "enlace": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "titulo_original": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "enlace": "https://www.aboutamazon.com/amazon-ergo",
+   "resumen": "",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Michael Caine has died",
+   "titulo_original": "Michael Caine has died",
+   "enlace": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+   "resumen": "",
+   "analisis": ""
+  }
+ ],
+ "ingles": null,
+ "modelos": []
+}
